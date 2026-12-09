@@ -1,0 +1,104 @@
+{
+  "blink": {
+    "everySec": [
+      3,
+      7
+    ],
+    "chances": {
+      "blink_both": 75,
+      "blink_alt": 15,
+      "blink_one": 5,
+      "blink_one_alt": 5
+    }
+  },
+  "places": {
+    "home": {
+      "idle": {
+        "everySec": [
+          25,
+          40
+        ],
+        "chances": {
+          "look_around": 60,
+          "scratch": 40
+        }
+      },
+      "tap": {
+        "chances": {
+          "wave": 60,
+          "wave_alt": 10,
+          "scratch": 30
+        }
+      },
+      "hold": {
+        "chances": {
+          "look_around": 100
+        }
+      }
+    },
+    "dig": {
+      "idle": {
+        "everySec": [
+          15,
+          30
+        ],
+        "chances": {
+          "look_around": 60,
+          "scratch": 40
+        }
+      }
+    },
+    "visit": {
+      "emote_wave": {
+        "chances": {
+          "wave": 80,
+          "wave_alt": 20
+        }
+      }
+    },
+    "find": {
+    }
+  },
+  "props": {
+    "plant_flag": {
+      "flag": {
+        "show": [
+          1.25,
+          2.17
+        ],
+        "part": "claw_r",
+        "grip": [
+          55,
+          170
+        ],
+        "gripAt": 0.22,
+        "tilt": [
+          [
+            1.25,
+            10
+          ],
+          [
+            1.4,
+            -4
+          ],
+          [
+            1.65,
+            0
+          ],
+          [
+            1.95,
+            -52
+          ],
+          [
+            2.05,
+            -46
+          ],
+          [
+            2.17,
+            -24
+          ]
+        ]
+      }
+    }
+  }
+}

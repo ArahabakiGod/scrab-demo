@@ -1,0 +1,190 @@
+{
+  "version": 1,
+  "notation": "Уютные уголки — готовые композиции вещей (GDD 7.3.3). Все доступны сразу. У уголка id, name и desc (тексты для игрока, переводы в content.json → preset.<id>.name/desc) и items: вещи по порядку. У вещи: item — id предмета, mode — режим (place предмета), on — floor (пол), wall (стена) или номер вещи этого уголка с площадкой (surface), на которой она стоит; x — по ширине от точки уголка (на мебели — от середины площадки), см; y — на полу глубина от стены, на стене высота над полом, на мебели от середины площадки к зрителю, см; angle, flip, scale — как у вещи в доме (необязательны). Уголок ставится только целиком, если на складе есть все его вещи.",
+  "presets": [
+    {
+      "id": "sleepy_nook",
+      "name": "Сонный уголок",
+      "desc": "Кроватка из шлёпанца, свечка и ловец снов над головой. Плохие сны застревают в сетке, хорошие пахнут морем.",
+      "items": [
+        {
+          "item": "decor_flipflop_bed",
+          "mode": "lay",
+          "on": "floor",
+          "x": 0,
+          "y": 16
+        },
+        {
+          "item": "candle_stub",
+          "mode": "stand",
+          "on": "floor",
+          "x": 19,
+          "y": 9
+        },
+        {
+          "item": "decor_dreamcatcher",
+          "mode": "hang",
+          "on": "wall",
+          "x": -4,
+          "y": 44
+        },
+        {
+          "item": "decor_picture_frame",
+          "mode": "hang",
+          "on": "wall",
+          "x": 14,
+          "y": 36
+        }
+      ]
+    },
+    {
+      "id": "sea_table",
+      "name": "Морской столик",
+      "desc": "Столик из коряги с аквариумом и раковиной, а над ним штурвал. Капитан этой норки — ты.",
+      "items": [
+        {
+          "item": "decor_driftwood_table",
+          "mode": "stand",
+          "on": "floor",
+          "x": 0,
+          "y": 9
+        },
+        {
+          "item": "decor_aquarium_jar",
+          "mode": "stand",
+          "on": 0,
+          "x": 5,
+          "y": 0
+        },
+        {
+          "item": "conch_shell",
+          "mode": "stand",
+          "on": 0,
+          "x": -8,
+          "y": 0
+        },
+        {
+          "item": "decor_ship_wheel",
+          "mode": "hang",
+          "on": "wall",
+          "x": 0,
+          "y": 52,
+          "scale": 0.7
+        },
+        {
+          "item": "starfish",
+          "mode": "hang",
+          "on": "wall",
+          "x": -24,
+          "y": 34
+        }
+      ]
+    },
+    {
+      "id": "firefly_corner",
+      "name": "Светлячковый угол",
+      "desc": "Гирлянда, фонарик из жестянки и лампа из бутылки. Ночью тут светлее, чем у луны в гостях.",
+      "items": [
+        {
+          "item": "decor_fairy_lights",
+          "mode": "hang",
+          "on": "wall",
+          "x": 0,
+          "y": 52
+        },
+        {
+          "item": "decor_can_lantern",
+          "mode": "stand",
+          "on": "floor",
+          "x": -14,
+          "y": 7
+        },
+        {
+          "item": "decor_bottle_lamp",
+          "mode": "stand",
+          "on": "floor",
+          "x": 12,
+          "y": 9
+        }
+      ]
+    },
+    {
+      "id": "pirate_den",
+      "name": "Пиратский закуток",
+      "desc": "Карта на стене, подзорная труба и якорь. Сокровищ пока нет, но настроение уже пиратское.",
+      "items": [
+        {
+          "item": "treasure_map",
+          "mode": "hang",
+          "on": "wall",
+          "x": 0,
+          "y": 42
+        },
+        {
+          "item": "spyglass",
+          "mode": "stand",
+          "on": "floor",
+          "x": -16,
+          "y": 7
+        },
+        {
+          "item": "decor_anchor",
+          "mode": "stand",
+          "on": "floor",
+          "x": 15,
+          "y": 6
+        },
+        {
+          "item": "message_bottle",
+          "mode": "stand",
+          "on": "floor",
+          "x": 0,
+          "y": 18,
+          "scale": 0.8
+        }
+      ]
+    },
+    {
+      "id": "tea_party",
+      "name": "Чаепитие",
+      "desc": "Стульчик, столик, чайник и букет. Чай с водорослями подаётся строго в пять.",
+      "items": [
+        {
+          "item": "decor_driftwood_table",
+          "mode": "stand",
+          "on": "floor",
+          "x": 0,
+          "y": 10
+        },
+        {
+          "item": "decor_toy_teapot",
+          "mode": "stand",
+          "on": 0,
+          "x": -5,
+          "y": 0
+        },
+        {
+          "item": "decor_flower_bouquet",
+          "mode": "stand",
+          "on": 0,
+          "x": 7,
+          "y": 0
+        },
+        {
+          "item": "decor_stick_chair",
+          "mode": "stand",
+          "on": "floor",
+          "x": -22,
+          "y": 13
+        },
+        {
+          "item": "decor_postcard",
+          "mode": "hang",
+          "on": "wall",
+          "x": 2,
+          "y": 34
+        }
+      ]
+    }
+  ]
+}

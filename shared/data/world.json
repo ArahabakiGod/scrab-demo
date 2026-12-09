@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "time": {
+    "timezone": "IANA-зона (например, Europe/Moscow) определяется и запоминается при первом входе. Все расписания (день/ночь, торговцы, сброс лимитов) считаются в ней.",
+    "timezone_change_cooldown_days": 7,
+    "timezone_change_rules": "Смена пояса не пересчитывает прошлое: новый пояс начинает действовать со следующего утра (06:00). Текущий торговец остаётся до конца своего срока.",
+    "daily_reset_hour": 6,
+    "phases": [
+      { "id": "dawn",  "from": 5,  "to": 7 },
+      { "id": "day",   "from": 7,  "to": 20 },
+      { "id": "dusk",  "from": 20, "to": 22 },
+      { "id": "night", "from": 22, "to": 5 }
+    ],
+    "night_events_phases": ["night"],
+    "day_events_phases": ["dawn", "day", "dusk"]
+  },
+  "seasons": {
+    "source": "Реальный календарь. Полушарие определяется по часовому поясу (список южных зон ниже) и меняется вместе с ним.",
+    "southern_timezone_prefixes": [
+      "Australia/", "Pacific/Auckland", "Pacific/Chatham", "Pacific/Fiji", "Pacific/Tahiti",
+      "America/Argentina/", "America/Santiago", "America/Sao_Paulo", "America/Montevideo", "America/Asuncion", "America/La_Paz", "America/Lima",
+      "Africa/Johannesburg", "Africa/Windhoek", "Africa/Maputo", "Indian/Mauritius", "Indian/Reunion", "Antarctica/"
+    ],
+    "list": [
+      { "id": "winter", "name": "Зима",  "months_north": [12, 1, 2], "months_south": [6, 7, 8],
+        "kind_mult": { "sea": 1.3, "people": 0.4, "wild": 1.0, "sky": 1.2 } },
+      { "id": "spring", "name": "Весна", "months_north": [3, 4, 5],  "months_south": [9, 10, 11],
+        "kind_mult": { "sea": 1.0, "people": 1.0, "wild": 1.3, "sky": 1.0 } },
+      { "id": "summer", "name": "Лето",  "months_north": [6, 7, 8],  "months_south": [12, 1, 2],
+        "kind_mult": { "sea": 0.9, "people": 1.5, "wild": 1.0, "sky": 1.0 } },
+      { "id": "autumn", "name": "Осень", "months_north": [9, 10, 11], "months_south": [3, 4, 5],
+        "kind_mult": { "sea": 1.2, "people": 0.7, "wild": 1.1, "sky": 1.1 } }
+    ]
+  },
+  "weather": {
+    "rules": "Погода меняется блоками по duration_hours (целые часы). Блоки идут подряд внутри игрового дня (с daily_reset_hour до следующего), следующая погода выбирается по весам сезона и не повторяет предыдущую. Генерация детерминирована: seed = игровой день + часовой пояс, поэтому у друзей в одном поясе погода совпадает (shared/src/weather.ts). Прогноз на forecast_hours часов виден игроку.",
+    "forecast_hours": 12,
+    "types": [
+      { "id": "clear", "name": "Ясно", "duration_hours": [4, 8],
+        "kind_mult": {},
+        "season_weight": { "winter": 20, "spring": 30, "summer": 40, "autumn": 20 } },
+      { "id": "cloudy", "name": "Облачно", "duration_hours": [3, 6],
+        "kind_mult": { "people": 0.8 },
+        "season_weight": { "winter": 30, "spring": 25, "summer": 15, "autumn": 30 } },
+      { "id": "heat", "name": "Жара", "duration_hours": [4, 8],
+        "kind_mult": { "people": 1.6, "sea": 0.9 },
+        "effects": { "event_weight": { "beach_party": 1.3, "volleyball": 1.5 } },
+        "season_weight": { "winter": 0, "spring": 5, "summer": 25, "autumn": 3 } },
+      { "id": "rain", "name": "Дождь", "duration_hours": [2, 5],
+        "kind_mult": { "people": 0.3, "sea": 1.3, "wild": 1.2 },
+        "effects": { "double_dig_chance": 0.1, "text": "Мокрый песок копается легче" },
+        "season_weight": { "winter": 15, "spring": 20, "summer": 10, "autumn": 25 } },
+      { "id": "wind", "name": "Ветер", "duration_hours": [2, 6],
+        "kind_mult": { "sea": 1.2, "people": 0.8 },
+        "effects": { "items_per_site_bonus": 1, "grid_bonus": [0, 1], "text": "Находки разбросаны шире, но их больше" },
+        "season_weight": { "winter": 15, "spring": 12, "summer": 5, "autumn": 15 } },
+      { "id": "fog", "name": "Туман", "duration_hours": [2, 4],
+        "kind_mult": { "people": 0.6 },
+        "effects": { "hide_hints": true, "rare_chance": 0.15, "text": "Подсказок не видно, зато редкое попадается чаще" },
+        "season_weight": { "winter": 10, "spring": 8, "summer": 3, "autumn": 12 } },
+      { "id": "thunderstorm", "name": "Гроза", "duration_hours": [2, 4],
+        "kind_mult": { "people": 0.1, "sea": 0.5, "wild": 0.5 },
+        "effects": { "closed_zones": ["far_cape", "dunes"], "after_end_trigger": "storm", "text": "Дальние зоны закрыты. После грозы гарантированно будет Шторм" },
+        "season_weight": { "winter": 5, "spring": 5, "summer": 7, "autumn": 8 } },
+      { "id": "frost", "name": "Заморозки", "duration_hours": [4, 10],
+        "kind_mult": { "people": 0.2, "sea": 1.1 },
+        "effects": { "top_layer_extra_hits": 1, "text": "Земля промёрзла: верхний слой каждой клетки на 1 удар твёрже" },
+        "season_weight": { "winter": 15, "spring": 0, "summer": 0, "autumn": 2 } }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "notes": {
+    "source": "Язык-исходник: на нём пишутся data/*.json и locales/ru/ui.json. Остальные языки переводятся с него.",
+    "fallback": "Если в выбранном языке нет ключа, берётся fallback, потом source. Для fallback-языка переводы обязательны (валидатор падает).",
+    "code": "BCP 47. Китайский разделён по письменности: zh-Hans (материк, Сингапур), zh-Hant (Тайвань, Гонконг, Макао).",
+    "aliases": "Языки устройства без своего перевода, которым показываем другой язык вместо fallback.",
+    "planned": "Кандидаты на вторую волну: добавляются в languages, когда будет готов хотя бы ui.json."
+  },
+  "source": "ru",
+  "fallback": "en",
+  "languages": [
+    { "code": "ru",      "native": "Русский",          "english": "Russian" },
+    { "code": "en",      "native": "English",          "english": "English" },
+    { "code": "de",      "native": "Deutsch",          "english": "German" },
+    { "code": "fr",      "native": "Français",         "english": "French" },
+    { "code": "es",      "native": "Español",          "english": "Spanish" },
+    { "code": "pt-BR",   "native": "Português (Brasil)", "english": "Portuguese (Brazil)" },
+    { "code": "it",      "native": "Italiano",         "english": "Italian" },
+    { "code": "ja",      "native": "日本語",            "english": "Japanese" },
+    { "code": "ko",      "native": "한국어",            "english": "Korean" },
+    { "code": "zh-Hans", "native": "简体中文",          "english": "Chinese (Simplified)" },
+    { "code": "zh-Hant", "native": "繁體中文",          "english": "Chinese (Traditional)" }
+  ],
+  "aliases": { "be": "ru", "kk": "ru", "ky": "ru" },
+  "planned": ["pl", "tr", "id", "th", "vi", "uk"]
+}

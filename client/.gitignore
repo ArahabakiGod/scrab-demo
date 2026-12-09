@@ -1,0 +1,27 @@
+node_modules/
+dist/
+coverage/
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.local
+.env.*.local
+*.tsbuildinfo
+
+# Capacitor / Android
+android/app/build/
+android/build/
+android/.gradle/
+android/local.properties
+android/app/src/main/assets/public/
+android/capacitor-cordova-android-plugins/
+*.keystore
+android/keystore.properties
+*.jks
+*.apk
+*.aab
+
+# Python (tools/art-import.py)
+__pycache__/
+*.pyc

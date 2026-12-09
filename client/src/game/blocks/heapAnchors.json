@@ -1,0 +1,974 @@
+{
+ "heap_clay_1x1_1": {
+  "loose": [
+   84.417,
+   439.942,
+   315.51,
+   -38.422
+  ],
+  "inside": true
+ },
+ "heap_clay_1x1_2": {
+  "loose": [
+   52.439,
+   423.696,
+   292.635,
+   -57.556
+  ],
+  "inside": true
+ },
+ "heap_clay_1x1_3": {
+  "loose": [
+   52.631,
+   440.112,
+   310.98,
+   -56.441
+  ],
+  "inside": true
+ },
+ "heap_clay_1x2_1": {
+  "loose": [
+   95.106,
+   332.244,
+   391.613,
+   -69.641
+  ],
+  "inside": true
+ },
+ "heap_clay_1x2_2": {
+  "loose": [
+   89.053,
+   350.778,
+   389.721,
+   -59.029
+  ],
+  "inside": true
+ },
+ "heap_clay_1x2_3": {
+  "loose": [
+   81.486,
+   369.018,
+   389.123,
+   -66.615
+  ],
+  "inside": true
+ },
+ "heap_clay_1x3_1": {
+  "loose": [
+   95.106,
+   332.244,
+   391.613,
+   -69.641
+  ],
+  "inside": true
+ },
+ "heap_clay_1x3_2": {
+  "loose": [
+   89.053,
+   350.778,
+   389.721,
+   -59.029
+  ],
+  "inside": true
+ },
+ "heap_clay_1x3_3": {
+  "loose": [
+   81.486,
+   369.018,
+   389.123,
+   -66.615
+  ],
+  "inside": true
+ },
+ "heap_clay_2x1_1": {
+  "loose": [
+   23.151,
+   389.007,
+   129.725,
+   -60.053
+  ],
+  "inside": true
+ },
+ "heap_clay_2x1_2": {
+  "loose": [
+   21.128,
+   392.455,
+   166.95,
+   -50.069
+  ],
+  "inside": true
+ },
+ "heap_clay_2x1_3": {
+  "loose": [
+   27.036,
+   392.754,
+   177.623,
+   -54.469
+  ],
+  "inside": true
+ },
+ "heap_clay_2x2_1": {
+  "loose": [
+   46.51,
+   417.49,
+   236.954,
+   -53.194
+  ],
+  "inside": true
+ },
+ "heap_clay_2x2_2": {
+  "loose": [
+   53.773,
+   420.019,
+   272.732,
+   -51.739
+  ],
+  "inside": true
+ },
+ "heap_clay_2x2_3": {
+  "loose": [
+   50.048,
+   415.237,
+   256.698,
+   -47.82
+  ],
+  "inside": true
+ },
+ "heap_clay_2x3_1": {
+  "loose": [
+   99.29,
+   340.313,
+   411.985,
+   -62.036
+  ],
+  "inside": true
+ },
+ "heap_clay_2x3_2": {
+  "loose": [
+   99.061,
+   351.12,
+   412.324,
+   -61.956
+  ],
+  "inside": true
+ },
+ "heap_clay_2x3_3": {
+  "loose": [
+   99.589,
+   341.876,
+   412.583,
+   -63.072
+  ],
+  "inside": true
+ },
+ "heap_clay_3x1_1": {
+  "loose": [
+   23.151,
+   389.007,
+   129.725,
+   -60.053
+  ],
+  "inside": true
+ },
+ "heap_clay_3x1_2": {
+  "loose": [
+   21.128,
+   392.455,
+   166.95,
+   -50.069
+  ],
+  "inside": true
+ },
+ "heap_clay_3x1_3": {
+  "loose": [
+   27.036,
+   392.754,
+   177.623,
+   -54.469
+  ],
+  "inside": true
+ },
+ "heap_clay_3x2_1": {
+  "loose": [
+   24.277,
+   406.64,
+   143.307,
+   -50.39
+  ],
+  "inside": true
+ },
+ "heap_clay_3x2_2": {
+  "loose": [
+   26.668,
+   406.64,
+   155.995,
+   -41.221
+  ],
+  "inside": true
+ },
+ "heap_clay_3x2_3": {
+  "loose": [
+   23.679,
+   414.41,
+   160.837,
+   -39.797
+  ],
+  "inside": true
+ },
+ "heap_clay_3x3_1": {
+  "loose": [
+   46.739,
+   417.628,
+   250.899,
+   -53.711
+  ],
+  "inside": true
+ },
+ "heap_clay_3x3_2": {
+  "loose": [
+   49.749,
+   412.708,
+   254.985,
+   -49.632
+  ],
+  "inside": true
+ },
+ "heap_clay_3x3_3": {
+  "loose": [
+   49.819,
+   417.698,
+   266.656,
+   -56.102
+  ],
+  "inside": true
+ },
+ "heap_limestone_1x1_1": {
+  "loose": [
+   85.247,
+   436.659,
+   329.51,
+   -34.023
+  ],
+  "inside": true
+ },
+ "heap_limestone_1x1_2": {
+  "loose": [
+   51.841,
+   423.397,
+   295.901,
+   -57.039
+  ],
+  "inside": true
+ },
+ "heap_limestone_1x1_3": {
+  "loose": [
+   53.826,
+   440.112,
+   316.476,
+   -56.361
+  ],
+  "inside": true
+ },
+ "heap_limestone_1x2_1": {
+  "loose": [
+   94.877,
+   319.461,
+   392.358,
+   -70.239
+  ],
+  "inside": true
+ },
+ "heap_limestone_1x2_2": {
+  "loose": [
+   80.532,
+   360.526,
+   390.657,
+   -61.698
+  ],
+  "inside": true
+ },
+ "heap_limestone_1x2_3": {
+  "loose": [
+   81.187,
+   363.147,
+   389.622,
+   -64.563
+  ],
+  "inside": true
+ },
+ "heap_limestone_1x3_1": {
+  "loose": [
+   94.877,
+   319.461,
+   392.358,
+   -70.239
+  ],
+  "inside": true
+ },
+ "heap_limestone_1x3_2": {
+  "loose": [
+   80.532,
+   360.526,
+   390.657,
+   -61.698
+  ],
+  "inside": true
+ },
+ "heap_limestone_1x3_3": {
+  "loose": [
+   81.187,
+   363.147,
+   389.622,
+   -64.563
+  ],
+  "inside": true
+ },
+ "heap_limestone_2x1_1": {
+  "loose": [
+   22.484,
+   389.691,
+   117.057,
+   -60.133
+  ],
+  "inside": true
+ },
+ "heap_limestone_2x1_2": {
+  "loose": [
+   20.691,
+   392.983,
+   176.712,
+   -54.082
+  ],
+  "inside": true
+ },
+ "heap_limestone_2x1_3": {
+  "loose": [
+   27.105,
+   391.649,
+   173.428,
+   -54.032
+  ],
+  "inside": true
+ },
+ "heap_limestone_2x2_1": {
+  "loose": [
+   45.245,
+   418.226,
+   250.382,
+   -53.194
+  ],
+  "inside": true
+ },
+ "heap_limestone_2x2_2": {
+  "loose": [
+   51.542,
+   418.824,
+   276.336,
+   -51.739
+  ],
+  "inside": true
+ },
+ "heap_limestone_2x2_3": {
+  "loose": [
+   49.45,
+   413.306,
+   254.208,
+   -48.677
+  ],
+  "inside": true
+ },
+ "heap_limestone_2x3_1": {
+  "loose": [
+   98.992,
+   351.12,
+   411.289,
+   -62.554
+  ],
+  "inside": true
+ },
+ "heap_limestone_2x3_2": {
+  "loose": [
+   98.394,
+   351.488,
+   411.547,
+   -61.618
+  ],
+  "inside": true
+ },
+ "heap_limestone_2x3_3": {
+  "loose": [
+   98.693,
+   353.051,
+   410.173,
+   -63.848
+  ],
+  "inside": true
+ },
+ "heap_limestone_3x1_1": {
+  "loose": [
+   22.484,
+   389.691,
+   117.057,
+   -60.133
+  ],
+  "inside": true
+ },
+ "heap_limestone_3x1_2": {
+  "loose": [
+   20.691,
+   392.983,
+   176.712,
+   -54.082
+  ],
+  "inside": true
+ },
+ "heap_limestone_3x1_3": {
+  "loose": [
+   27.105,
+   391.649,
+   173.428,
+   -54.032
+  ],
+  "inside": true
+ },
+ "heap_limestone_3x2_1": {
+  "loose": [
+   24.277,
+   406.64,
+   142.531,
+   -50.907
+  ],
+  "inside": true
+ },
+ "heap_limestone_3x2_2": {
+  "loose": [
+   25.173,
+   405.973,
+   154.023,
+   -41.48
+  ],
+  "inside": true
+ },
+ "heap_limestone_3x2_3": {
+  "loose": [
+   23.38,
+   414.709,
+   159.981,
+   -40.234
+  ],
+  "inside": true
+ },
+ "heap_limestone_3x3_1": {
+  "loose": [
+   45.474,
+   418.893,
+   249.525,
+   -51.918
+  ],
+  "inside": true
+ },
+ "heap_limestone_3x3_2": {
+  "loose": [
+   49.082,
+   413.375,
+   258.331,
+   -48.338
+  ],
+  "inside": true
+ },
+ "heap_limestone_3x3_3": {
+  "loose": [
+   49.68,
+   415.904,
+   264.561,
+   -57.039
+  ],
+  "inside": true
+ },
+ "heap_sand_1x1_1": {
+  "loose": [
+   71.335,
+   440.913,
+   346.518,
+   -32.969
+  ],
+  "inside": true
+ },
+ "heap_sand_1x1_2": {
+  "loose": [
+   51.542,
+   433.697,
+   292.715,
+   -56.361
+  ],
+  "inside": true
+ },
+ "heap_sand_1x1_3": {
+  "loose": [
+   52.631,
+   421.669,
+   310.9,
+   -57.298
+  ],
+  "inside": true
+ },
+ "heap_sand_1x2_1": {
+  "loose": [
+   96.142,
+   338.566,
+   404.159,
+   -72.827
+  ],
+  "inside": true
+ },
+ "heap_sand_1x2_2": {
+  "loose": [
+   103.542,
+   375.341,
+   405.434,
+   -66.098
+  ],
+  "inside": true
+ },
+ "heap_sand_1x2_3": {
+  "loose": [
+   97.539,
+   381.045,
+   403.801,
+   -71.533
+  ],
+  "inside": true
+ },
+ "heap_sand_1x3_1": {
+  "loose": [
+   95.8,
+   227.171,
+   410.216,
+   -42.884
+  ],
+  "inside": true
+ },
+ "heap_sand_1x3_2": {
+  "loose": [
+   95.57,
+   228.039,
+   406.014,
+   -42.964
+  ],
+  "inside": true
+ },
+ "heap_sand_1x3_3": {
+  "loose": [
+   94.903,
+   227.838,
+   409.181,
+   -43.482
+  ],
+  "inside": true
+ },
+ "heap_sand_2x1_1": {
+  "loose": [
+   12.621,
+   407.238,
+   85.881,
+   -32.013
+  ],
+  "inside": true
+ },
+ "heap_sand_2x1_2": {
+  "loose": [
+   14.415,
+   408.524,
+   83.596,
+   -34.361
+  ],
+  "inside": true
+ },
+ "heap_sand_2x1_3": {
+  "loose": [
+   13.219,
+   408.433,
+   90.398,
+   -37.579
+  ],
+  "inside": true
+ },
+ "heap_sand_2x2_1": {
+  "loose": [
+   48.484,
+   422.778,
+   244.725,
+   -52.479
+  ],
+  "inside": true
+ },
+ "heap_sand_2x2_2": {
+  "loose": [
+   43.014,
+   418.295,
+   233.681,
+   -53.076
+  ],
+  "inside": true
+ },
+ "heap_sand_2x2_3": {
+  "loose": [
+   48.186,
+   422.778,
+   242.505,
+   -54.629
+  ],
+  "inside": true
+ },
+ "heap_sand_2x3_1": {
+  "loose": [
+   105.566,
+   357.997,
+   393.208,
+   -70.417
+  ],
+  "inside": true
+ },
+ "heap_sand_2x3_2": {
+  "loose": [
+   105.566,
+   358.157,
+   393.8,
+   -70.06
+  ],
+  "inside": true
+ },
+ "heap_sand_2x3_3": {
+  "loose": [
+   105.268,
+   358.595,
+   393.542,
+   -70.06
+  ],
+  "inside": true
+ },
+ "heap_sand_3x1_1": {
+  "loose": [
+   11.127,
+   410.824,
+   70.026,
+   -31.157
+  ],
+  "inside": true
+ },
+ "heap_sand_3x1_2": {
+  "loose": [
+   10.231,
+   408.433,
+   62.496,
+   -35.298
+  ],
+  "inside": true
+ },
+ "heap_sand_3x1_3": {
+  "loose": [
+   8.736,
+   403.054,
+   54.392,
+   -34.572
+  ],
+  "inside": true
+ },
+ "heap_sand_3x2_1": {
+  "loose": [
+   27.634,
+   403.95,
+   138.125,
+   -42.323
+  ],
+  "inside": true
+ },
+ "heap_sand_3x2_2": {
+  "loose": [
+   26.209,
+   404.847,
+   127.231,
+   -52.276
+  ],
+  "inside": true
+ },
+ "heap_sand_3x2_3": {
+  "loose": [
+   25.611,
+   408.433,
+   129.953,
+   -41.849
+  ],
+  "inside": true
+ },
+ "heap_sand_3x3_1": {
+  "loose": [
+   43.105,
+   419.192,
+   235.474,
+   -50.827
+  ],
+  "inside": true
+ },
+ "heap_sand_3x3_2": {
+  "loose": [
+   43.105,
+   415.696,
+   237.755,
+   -50.667
+  ],
+  "inside": true
+ },
+ "heap_sand_3x3_3": {
+  "loose": [
+   48.484,
+   423.675,
+   243.393,
+   -53.853
+  ],
+  "inside": true
+ },
+ "heap_shell_grit_1x1_1": {
+  "loose": [
+   80.233,
+   423.5,
+   298.478,
+   -35.495
+  ],
+  "inside": true
+ },
+ "heap_shell_grit_1x1_2": {
+  "loose": [
+   52.071,
+   421.236,
+   293.75,
+   -56.959
+  ],
+  "inside": true
+ },
+ "heap_shell_grit_1x1_3": {
+  "loose": [
+   45.176,
+   438.618,
+   309.784,
+   -56.521
+  ],
+  "inside": true
+ },
+ "heap_shell_grit_1x2_1": {
+  "loose": [
+   93.911,
+   344.314,
+   397.048,
+   -72.568
+  ],
+  "inside": true
+ },
+ "heap_shell_grit_1x2_2": {
+  "loose": [
+   96.371,
+   352.158,
+   405.2,
+   -62.912
+  ],
+  "inside": true
+ },
+ "heap_shell_grit_1x2_3": {
+  "loose": [
+   93.008,
+   354.597,
+   404.941,
+   -66.794
+  ],
+  "inside": true
+ },
+ "heap_shell_grit_1x3_1": {
+  "loose": [
+   93.911,
+   344.314,
+   397.048,
+   -72.568
+  ],
+  "inside": true
+ },
+ "heap_shell_grit_1x3_2": {
+  "loose": [
+   96.371,
+   352.158,
+   405.2,
+   -62.912
+  ],
+  "inside": true
+ },
+ "heap_shell_grit_1x3_3": {
+  "loose": [
+   93.008,
+   354.597,
+   404.941,
+   -66.794
+  ],
+  "inside": true
+ },
+ "heap_shell_grit_2x1_1": {
+  "loose": [
+   21.955,
+   383.697,
+   125.646,
+   -67.423
+  ],
+  "inside": true
+ },
+ "heap_shell_grit_2x1_2": {
+  "loose": [
+   19.794,
+   392.039,
+   152.889,
+   -49.836
+  ],
+  "inside": true
+ },
+ "heap_shell_grit_2x1_3": {
+  "loose": [
+   25.083,
+   392.636,
+   153.666,
+   -52.22
+  ],
+  "inside": true
+ },
+ "heap_shell_grit_2x2_1": {
+  "loose": [
+   45.336,
+   419.123,
+   253.13,
+   -51.321
+  ],
+  "inside": true
+ },
+ "heap_shell_grit_2x2_2": {
+  "loose": [
+   52.508,
+   419.123,
+   274.365,
+   -51.998
+  ],
+  "inside": true
+ },
+ "heap_shell_grit_2x2_3": {
+  "loose": [
+   49.749,
+   413.444,
+   252.834,
+   -48.079
+  ],
+  "inside": true
+ },
+ "heap_shell_grit_2x3_1": {
+  "loose": [
+   99.13,
+   351.12,
+   412.922,
+   -62.813
+  ],
+  "inside": true
+ },
+ "heap_shell_grit_2x3_2": {
+  "loose": [
+   98.095,
+   349.855,
+   413.18,
+   -61.876
+  ],
+  "inside": true
+ },
+ "heap_shell_grit_2x3_3": {
+  "loose": [
+   98.992,
+   351.488,
+   411.547,
+   -61.618
+  ],
+  "inside": true
+ },
+ "heap_shell_grit_3x1_1": {
+  "loose": [
+   21.955,
+   383.697,
+   125.646,
+   -67.423
+  ],
+  "inside": true
+ },
+ "heap_shell_grit_3x1_2": {
+  "loose": [
+   19.794,
+   392.039,
+   152.889,
+   -49.836
+  ],
+  "inside": true
+ },
+ "heap_shell_grit_3x1_3": {
+  "loose": [
+   25.083,
+   392.636,
+   153.666,
+   -52.22
+  ],
+  "inside": true
+ },
+ "heap_shell_grit_3x2_1": {
+  "loose": [
+   23.978,
+   406.64,
+   140.3,
+   -51.425
+  ],
+  "inside": true
+ },
+ "heap_shell_grit_3x2_2": {
+  "loose": [
+   26.07,
+   406.042,
+   155.736,
+   -39.975
+  ],
+  "inside": true
+ },
+ "heap_shell_grit_3x2_3": {
+  "loose": [
+   23.978,
+   414.111,
+   161.774,
+   -41.171
+  ],
+  "inside": true
+ },
+ "heap_shell_grit_3x3_1": {
+  "loose": [
+   45.405,
+   418.594,
+   247.035,
+   -54.488
+  ],
+  "inside": true
+ },
+ "heap_shell_grit_3x3_2": {
+  "loose": [
+   49.082,
+   413.604,
+   257.474,
+   -48.596
+  ],
+  "inside": true
+ },
+ "heap_shell_grit_3x3_3": {
+  "loose": [
+   49.29,
+   417.329,
+   267.771,
+   -55.246
+  ],
+  "inside": true
+ }
+}

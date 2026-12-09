@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "calendar": {
+    "slots": [
+      { "shells": 100 },
+      { "travel_energy": 1 },
+      { "items": { "con_seaweed_snack": 2 } },
+      { "shells": 150 },
+      { "pearls": 3 },
+      { "items": { "con_soda": 1 } },
+      { "items": { "driftwood": 2, "rope_scrap": 2, "decor_postcard": 1 } },
+      { "shells": 150 },
+      { "travel_energy": 2 },
+      { "items": { "con_seaweed_snack": 3 } },
+      { "shells": 200 },
+      { "pearls": 5 },
+      { "items": { "con_travel_tea": 1 } },
+      { "items": { "sea_glass": 2, "cork": 3, "decor_wooden_spool": 1 } },
+      { "shells": 200 },
+      { "travel_energy": 2 },
+      { "items": { "con_soda": 2 } },
+      { "shells": 250 },
+      { "pearls": 5 },
+      { "items": { "con_travel_tea": 1 } },
+      { "items": { "copper_wire": 2, "canvas_scrap": 2, "mirror_shard": 1 } },
+      { "shells": 300 },
+      { "travel_energy": 3 },
+      { "season_box": true }
+    ],
+    "after": { "pearls": 3 }
+  },
+  "season_box": {
+    "default": {
+      "winter": ["decor_fairy_lights", "decor_can_lantern", "decor_knot_board"],
+      "spring": ["decor_flower_bouquet", "decor_kite", "decor_pennant"],
+      "summer": ["decor_cocktail_umbrella", "decor_toy_boat", "decor_sail_rug"],
+      "autumn": ["decor_dreamcatcher", "decor_wind_chime", "decor_horseshoe"]
+    },
+    "by_season": {},
+    "first_season": "2026_autumn",
+    "price": { "common": 40, "uncommon": 60, "rare": 100, "epic": 160 },
+    "empty_grant": { "pearls": 15 }
+  },
+  "roulette": {
+    "slots": [
+      { "weight": 6, "grant": { "shells": 60 } },
+      { "weight": 5, "grant": { "shells": 120 } },
+      { "weight": 3, "grant": { "shells": 250 } },
+      { "weight": 5, "grant": { "travel_energy": 1 } },
+      { "weight": 3, "grant": { "travel_energy": 2 } },
+      { "weight": 4, "grant": { "items": { "con_seaweed_snack": 2 } } },
+      { "weight": 1, "grant": { "pearls": 3 } }
+    ]
+  }
+}

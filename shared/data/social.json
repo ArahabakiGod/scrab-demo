@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "friends": {
+    "unlock_level": 3,
+    "max_friends": 100,
+    "max_pending_requests": 50,
+    "add_methods": ["friend_code", "nickname_search", "referral_link", "from_leaderboard_profile", "after_visit"]
+  },
+  "profile": {
+    "fields": ["crab_name", "level", "avatar_snapshot", "frame", "background", "title", "badges", "showcase", "collection_progress", "home_likes"],
+    "crab_name": { "min_len": 2, "max_len": 16, "rename_cost_pearls": 50, "first_rename_free": true, "moderation": "фильтр нецензурной лексики на сервере" },
+    "showcase_slots": 3,
+    "badges_displayed": 3,
+    "avatar_snapshot": "Портрет краба в текущей косметике, рендерится при изменении гардероба"
+  },
+  "profile_cosmetics": [
+    { "id": "frame_default",         "type": "frame",      "name": "Простая рамка",         "source": "default" },
+    { "id": "frame_shell",           "type": "frame",      "name": "Рамка из ракушек",      "source": "level" },
+    { "id": "frame_driftwood",       "type": "frame",      "name": "Рамка из плавника",     "source": "level" },
+    { "id": "frame_pearl",           "type": "frame",      "name": "Жемчужная рамка",       "source": "level" },
+    { "id": "frame_star",            "type": "frame",      "name": "Звёздная рамка",        "source": "level" },
+    { "id": "frame_legendary",       "type": "frame",      "name": "Рамка легенды пляжа",   "source": "level" },
+    { "id": "bg_default",            "type": "background", "name": "Песок",                 "source": "default" },
+    { "id": "bg_sunset",             "type": "background", "name": "Закат",                 "source": "level" },
+    { "id": "bg_night_beach",        "type": "background", "name": "Ночной пляж",           "source": "level" },
+    { "id": "bg_underwater",         "type": "background", "name": "Под водой",             "source": "level" },
+    { "id": "bg_starry_sky",         "type": "background", "name": "Звёздное небо",         "source": "level" },
+    { "id": "title_newbie",          "type": "title",      "name": "Новичок пляжа",         "source": "default" },
+    { "id": "title_digger",          "type": "title",      "name": "Копатель",              "source": "level" },
+    { "id": "title_treasure_hunter", "type": "title",      "name": "Охотник за сокровищами", "source": "level" },
+    { "id": "title_collector",       "type": "title",      "name": "Коллекционер",          "source": "level" },
+    { "id": "title_beach_legend",    "type": "title",      "name": "Легенда пляжа",         "source": "level" },
+    { "id": "title_scrap_king",      "type": "title",      "name": "Король хлама",          "source": "level" },
+    { "id": "title_gull_nemesis",    "type": "title",      "name": "Гроза чаек",            "source": "achievement" },
+    { "id": "title_generous",        "type": "title",      "name": "Щедрая клешня",         "source": "achievement" },
+    { "id": "title_good_neighbor",   "type": "title",      "name": "Добрый сосед",          "source": "social" },
+    { "id": "title_soul_of_beach",   "type": "title",      "name": "Душа пляжа",            "source": "social" },
+    { "id": "title_old_salt",        "type": "title",      "name": "Морской волк",          "source": "achievement" },
+    { "id": "badge_mailbox",         "type": "badge",      "name": "Свой почтовый ящик",    "source": "level" },
+    { "id": "badge_max_level",       "type": "badge",      "name": "Максимальный уровень",  "source": "level" },
+    { "id": "badge_first_legendary", "type": "badge",      "name": "Первая легенда",        "source": "achievement" },
+    { "id": "badge_all_sets",        "type": "badge",      "name": "Все коллекции",         "source": "achievement" },
+    { "id": "badge_referrer",        "type": "badge",      "name": "Привёл друзей",         "source": "referral" }
+  ],
+  "home_visits": {
+    "unlock_level": 3,
+    "privacy": ["everyone", "friends", "nobody"],
+    "default_privacy": "friends",
+    "offline_visit": "Если хозяин не в игре, гость гуляет по снимку дома (последняя сохранённая расстановка). Хозяина нет, есть только его краб-статист, спящий в гамаке или сидящий у входа.",
+    "co_presence": {
+      "max_crabs": 2,
+      "flow": "Гость «стучится» → хозяину приходит запрос (in-app и push) → хозяин принимает в течение 60 с → оба краба в доме в реальном времени",
+      "request_timeout_sec": 60,
+      "session_max_minutes": 30,
+      "reconnect_grace_sec": 12,
+      "host_away_grace_sec": 45,
+      "knock_cooldown_sec": 30,
+      "sync": "Позиции и анимации 10 раз в секунду, эмоции и фото — событиями"
+    },
+    "limits": {
+      "pos_send_hz": 10,
+      "pos_max_per_sec": 25,
+      "emote_cooldown_ms": 700
+    },
+    "guest_actions": ["walk", "emote", "like_home", "photo", "inspect_decor", "leave_gift"],
+    "likes": { "per_home_per_day": 1, "used_in": "leaderboard_home_likes" },
+    "emotes": ["wave", "dance", "clap_claws", "heart", "laugh", "sleepy", "show_item", "hug"]
+  },
+  "photo_mode": {
+    "unlock_level": 1,
+    "features": [
+      "скрыть интерфейс",
+      "свободная камера в пределах дома или места раскопок, зум",
+      "позы и эмоции краба (и гостя при совместном визите)",
+      "фильтры: тёплый, закат, ночь, винтаж, полароид",
+      "рамки (часть открывается уровнями)",
+      "время суток и погода — как в игре, без подмены",
+      "сохранение в галерею и «Поделиться»"
+    ],
+    "watermark": "Небольшой логотип игры в углу, отключаемый",
+    "works_in": ["home", "friend_home", "dig_site"]
+  },
+  "social_points": {
+    "notation": "Социальные очки (shared/src/social-points.ts): копятся за дружеские дела и не тратятся. sources — за что и сколько: points за раз, не больше daily_cap раз за игровой день (по поясу игрока). rewards — трек: at — сколько очков набрать за всё время, награда забирается кнопкой (shells, pearls, items — уникальные вещи exclusive: social, profile — косметика мини-профиля). Опыта за дружеские дела нет: за них очки.",
+    "sources": {
+      "gift_sent":  { "points": 10, "daily_cap": 5 },
+      "home_like":  { "points": 3,  "daily_cap": 5 },
+      "home_visit": { "points": 2,  "daily_cap": 5 }
+    },
+    "rewards": [
+      { "at": 30,   "shells": 200 },
+      { "at": 80,   "items": ["decor_shell_mailbox"] },
+      { "at": 150,  "profile": ["title_good_neighbor"] },
+      { "at": 250,  "items": ["decor_postcard_garland"] },
+      { "at": 400,  "pearls": 20 },
+      { "at": 600,  "items": ["decor_friendship_bench"] },
+      { "at": 900,  "profile": ["title_soul_of_beach"] },
+      { "at": 1300, "items": ["decor_guest_lantern"] }
+    ]
+  },
+  "mailbox": {
+    "unlock_level": 5,
+    "capacity_stat": "mailbox_capacity",
+    "gift_types": ["item", "shells"],
+    "rules": {
+      "from_friends": { "daily_send_limit": 5, "max_rarity": "epic" },
+      "from_strangers": { "daily_send_limit": 3, "per_recipient_per_day": 1, "max_rarity": "rare", "shells_max": 200 },
+      "never_giftable": ["legendary", "exclusive:level", "exclusive:social", "exclusive:achievement"],
+      "full_mailbox": "Если ящик полон, подарок отправить нельзя, отправитель видит «Ящик переполнен»",
+      "note_max_len": 60,
+      "note_preset_only_for_strangers": true
+    },
+    "anti_abuse": "Лимиты защищают от передачи ценностей между аккаунтами (фарм и продажа за реальные деньги). Все отправки проверяются на сервере."
+  },
+  "referrals": {
+    "code_format": "6 символов, латиница без похожих букв",
+    "invitee_reward": { "pearls": 20, "shells": 200, "items": ["cos_bottle_cap_hat"] },
+    "inviter_milestones": [
+      { "invitee_level": 3,  "reward": { "shells": 400 } },
+      { "invitee_level": 8,  "reward": { "pearls": 20 } },
+      { "invitee_level": 15, "reward": { "pearls": 50, "profile": ["badge_referrer"] } }
+    ],
+    "max_rewarded_referrals": 20,
+    "auto_friend": true
+  },
+  "leaderboards": [
+    { "id": "level",        "name": "Уровень краба",       "period": "all_time" },
+    { "id": "collection",   "name": "Коллекционеры",       "period": "all_time", "metric": "процент собранных наборов" },
+    { "id": "home_likes",   "name": "Самый уютный дом",    "period": "weekly" },
+    { "id": "weekly_haul",  "name": "Улов недели",         "period": "weekly", "metric": "сумма value найденных предметов" }
+  ]
+}

@@ -1,0 +1,20 @@
+# dependencies and build output
+node_modules/
+dist/
+demo-dist/
+coverage/
+
+# local data and secrets
+.env
+.env.*
+*.log
+.data/
+keystore.properties
+*.jks
+*.keystore
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

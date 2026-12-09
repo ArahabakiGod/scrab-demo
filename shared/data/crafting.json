@@ -1,0 +1,39 @@
+{
+  "version": 2,
+  "notation": {
+    "master": "Кто мастерит: id NPC из progression.json → journal.npcs (имя, вид, заметка дневника и приветствие живут там). Мастер не торговец: всегда на месте, ничего не покупает и не продаёт (GDD 10.4).",
+    "unlock_level": "С какого уровня краба открыта мастерская на карте-хабе (точка kind: workshop в hub.json).",
+    "max_batch": "Сколько штук одного рецепта можно заказать за раз (защита от мусора в запросе). Рецепт со слотами — всегда по одной вещи.",
+    "recipes": "id — стабильный snake_case, по нему сервер принимает заказ (переименовывать только осознанно). result — id предмета, count — сколько штук получится (по умолчанию 1). materials — что уходит со склада (надетое в клешнях не тратится), только вещи без примет. slots — материалы на выбор: группы слотов { accepts: какие предметы принимает, count: сколько слотов (по умолчанию 1) }; игрок сам кладёт в каждый слот штуку со склада, вещи с приметами (items.json → traits) идут только сюда. Состав запоминает вещь с parts в items.json (там же, как он виден). shells — плата мастеру блёстками за работу (по умолчанию 0). level — с какого уровня краба рецепт открыт (по умолчанию 1). Вкладку мастерской задаёт категория результата, порядок внутри вкладки — порядок здесь.",
+    "logic": "Рецепт логичен (GDD 10.4): вещь делается из того, из чего она видимо состоит, без материалов «для веса» и без лишних штук (одна бутылка на одну флягу). Меняешь рецепт — сверь с art предмета, и наоборот."
+  },
+  "master": "otter",
+  "unlock_level": 1,
+  "max_batch": 20,
+  "recipes": [
+    { "id": "spoon_shovel",     "result": "upg_spoon_shovel",     "materials": { "spoon": 1, "rope_scrap": 1 }, "shells": 10 },
+    { "id": "crowbar",          "result": "upg_crowbar",          "materials": { "rusty_nail": 1, "rope_scrap": 1 }, "shells": 15 },
+    { "id": "palm_rake",        "result": "upg_palm_rake",        "materials": { "rope_scrap": 1 }, "slots": [{ "accepts": ["plastic_fork"] }], "shells": 10 },
+    { "id": "bottle_canteen",   "result": "upg_bottle_canteen",   "materials": { "plastic_bottle": 1, "cork": 1, "rope_scrap": 1 }, "shells": 15 },
+    { "id": "flashlight",       "result": "upg_flashlight",       "materials": { "tin_can": 1, "battery": 2, "copper_wire": 1, "light_bulb": 1 }, "shells": 40 },
+    { "id": "shell_garland",    "result": "decor_shell_garland",  "materials": { "rope_scrap": 1 }, "slots": [{ "accepts": ["scallop_shell", "cowrie_shell", "starfish", "sand_dollar"], "count": 5 }], "shells": 10 },
+    { "id": "bottle_lamp",      "result": "decor_bottle_lamp",    "materials": { "plastic_bottle": 1, "rope_scrap": 1 }, "slots": [{ "accepts": ["glowstick"], "count": 2 }], "shells": 20 },
+    { "id": "fairy_lights",     "result": "decor_fairy_lights",   "materials": { "copper_wire": 2, "battery": 1, "light_bulb": 5 }, "shells": 25 },
+    { "id": "knot_board",       "result": "decor_knot_board",    "materials": { "driftwood": 1, "rope_scrap": 3 }, "shells": 15 },
+    { "id": "dreamcatcher",     "result": "decor_dreamcatcher",  "materials": { "driftwood": 1, "fishing_net_scrap": 1, "fishing_line": 1, "seagull_feather": 2 }, "shells": 15 },
+    { "id": "flipflop_bed",     "result": "decor_flipflop_bed",  "materials": { "broken_flipflop": 1 }, "slots": [{ "accepts": ["lonely_sock"] }], "shells": 10 },
+    { "id": "stick_chair",      "result": "decor_stick_chair",   "materials": { "popsicle_stick": 4, "canvas_scrap": 1 }, "shells": 10 },
+    { "id": "driftwood_table",  "result": "decor_driftwood_table", "materials": { "driftwood": 2, "rusty_nail": 4, "rope_scrap": 1 }, "shells": 40 },
+    { "id": "can_lantern",      "result": "decor_can_lantern",   "materials": { "tin_can": 1, "candle_stub": 1, "copper_wire": 1 }, "shells": 15 },
+    { "id": "wind_chime",       "result": "decor_wind_chime",    "materials": { "driftwood": 1, "fishing_line": 1 }, "slots": [{ "accepts": ["sea_glass"], "count": 5 }], "shells": 20 },
+    { "id": "cap_mosaic",       "result": "decor_cap_mosaic",    "materials": { "driftwood": 1 }, "slots": [{ "accepts": ["bottle_cap"], "count": 19 }], "shells": 30 },
+    { "id": "gear_clock",       "result": "decor_gear_clock",    "materials": { "gear": 3, "copper_wire": 1, "bolt_nut": 1, "battery": 1 }, "shells": 40 },
+    { "id": "tin_robot",        "result": "decor_tin_robot",     "materials": { "tin_can": 2, "bolt_nut": 4, "copper_wire": 1 }, "shells": 30 },
+    { "id": "sail_rug",         "result": "decor_sail_rug",      "materials": { "canvas_scrap": 1, "rope_scrap": 2 }, "shells": 10 },
+    { "id": "mirror_mosaic",    "result": "decor_mirror_mosaic", "materials": { "mirror_shard": 3, "driftwood": 1 }, "shells": 25 },
+    { "id": "bottle_cap_hat",   "result": "cos_bottle_cap_hat",   "materials": { "rope_scrap": 1 }, "slots": [{ "accepts": ["bottle_cap"] }] },
+    { "id": "pirate_bandana",   "result": "cos_pirate_bandana",   "materials": { "canvas_scrap": 1 }, "shells": 10 },
+    { "id": "bottle_cap_crown", "result": "cos_bottle_cap_crown", "materials": { "copper_wire": 2 }, "slots": [{ "accepts": ["bottle_cap"], "count": 5 }], "shells": 100, "level": 5 },
+    { "id": "seaweed_snack",    "result": "con_seaweed_snack",    "materials": { "seaweed": 3 } }
+  ]
+}

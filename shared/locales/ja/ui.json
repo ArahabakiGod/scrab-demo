@@ -1,0 +1,85 @@
+{
+  "app": {
+    "load_error": "セーブデータを読み込めませんでした：{error}"
+  },
+  "format": {
+    "list_separator": "、"
+  },
+  "nav": {
+    "home": "おうち",
+    "storage": "倉庫",
+    "go_home": "おうちに帰る",
+    "island": "島"
+  },
+  "hud": {
+    "level": "Lv.{level}",
+    "settings": "設定",
+    "travel": "旅"
+  },
+  "phase": {
+    "dawn": "夜明け",
+    "day": "昼",
+    "dusk": "夕暮れ",
+    "night": "夜"
+  },
+  "beach": {
+    "time_left": "残り {h}時間{m}分",
+    "time_left_min": "残り {m}分",
+    "zone_locked": "Lv.{level}で解放",
+    "zone_quiet": "今は静かです",
+    "site": "{event} · {size}",
+    "cost": "旅 {travel} · 体力 {stamina}",
+    "zone_locked_toast": "このエリアはLv.{level}で解放されます",
+    "zone_idle": "ここではまだ何も起きていません",
+    "no_energy": "旅のエネルギーが足りません"
+  },
+  "dig": {
+    "stamina": "体力：{value} / {max}",
+    "found": "見つけた数：{count}",
+    "hint": "ヒント：お宝が埋まっているマスがひとつキラキラ光ります",
+    "hint_nothing": "おめめにはもう何も見えません",
+    "finish_item_first": "まずはお宝を全部掘り出そう",
+    "no_stamina": "今回のおでかけの体力が尽きました"
+  },
+  "sortie": {
+    "empty": "手ぶらで帰ってきました",
+    "carried": "{count}個持ち帰り：{names}"
+  },
+  "controls": {
+    "choose_title": "カニの操作方法は？",
+    "tap_title": "タップ",
+    "tap_text": "行きたい場所をタップすると、カニが自分で歩いていきます。片手でらくらく。",
+    "joystick_title": "スティック",
+    "joystick_text": "画面に触れた場所にスティックが出てきます。自分で操作したい人向け。",
+    "done": "決定",
+    "change_later": "設定からいつでも変更できます。"
+  },
+  "settings": {
+    "title": "設定",
+    "controls": "カニの操作",
+    "language": "言語",
+    "language_auto": "端末の設定に合わせる（{language}）",
+    "timezone": "タイムゾーン",
+    "timezone_text": "{zone}。昼と夜、商人の来訪はこのタイムゾーンで決まります。変更は{count}日に1回まで（近日対応）。",
+    "reset": "進行状況をリセット",
+    "reset_confirm": "すべての進行状況を消去しますか？元に戻せません。",
+    "close": "閉じる"
+  },
+  "storage": {
+    "title": "倉庫",
+    "empty": "まだ空っぽです。浜辺に行ってみよう！"
+  },
+  "onboarding": {
+    "storm_title": "嵐がおさまった",
+    "storm_text": "小さなカニが浜辺に打ち上げられ、ヤシの木の下に隠れました。この子の名前は？",
+    "name_placeholder": "カニの名前",
+    "start": "はじめる",
+    "name_rules": "{min}〜{max}文字。最初の名前変更は無料です。"
+  },
+  "map": {
+    "to_island": "地図に戻る",
+    "region_go": "移動する",
+    "region_merchant": "商人：{name}",
+    "region_soon": "今後のアップデートで登場予定"
+  }
+}

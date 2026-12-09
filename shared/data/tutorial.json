@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "notation": {
+    "about": "Обучающие вылазки (docs/TUTORIAL.md). Каждый урок это скриптованное место раскопок: раскладка лежит здесь, а не выводится из seed. Событие урока в events.json помечено scripted: true, там же stamina (силы вылазки).",
+    "ground_letters": "Буквы пород в строках ground: s песок, g ракушечник, c глина, l известняк. Неактивная клетка поля везде точка.",
+    "grid": "Форма поля: строки одной длины, # клетка поля, . пляж (клетка не копается). Ширина w = длина строки, высота h = число строк. Число # должно совпадать с cells_override события.",
+    "ground": "Породы по слоям: массив слоёв сверху вниз, слой это строки той же формы, что grid. Число слоёв = layers события.",
+    "items": "Находки: item — id предмета, x и y — левый верхний угол рамки фигуры, rot — поворот 0..3 (grid-pack), layer — на каком слое лежит (1 — под верхним), count — штук в находке (стопка). Порядок в списке это порядок обучения: подсказки ведут по нему.",
+    "hints": "Сколько подсказок-глазиков выдаётся на вылазку (в прокачке их ещё нет).",
+    "block_home": "true — кнопка «Домой» заблокирована, пока не выполнены goals.",
+    "goals": "Когда урок пройден. found — сколько штук каких предметов должно быть расчищено (id предмета → штук), cleaned — сколько находок расчищено (любых).",
+    "sieve": "Есть поле — на уроке доступно сито (GDD 5.2.3) и Петрос знакомит с ним; layers_per_fill — сколько пробитых слоёв наполняют сито на этом уроке (в обычной игре 10, sieve.json). Не больше числа находок, которые урок требует расчистить, чтобы сито гарантированно наполнилось. Нет поля — на уроке сита нет. first_loot — заданная добыча первой просейки (красивое вместо случайного): item — id предмета из loot сита, count — штук. lock_leave: true — в окне «Сито не просеяно» кнопка «Уйти» заблокирована, пока порция не просеяна.",
+    "reward": "Награда за урок (сверх опыта вылазки): shells — блёстки. Урок 1 должен давать не меньше цены крафта совка (crafting.json → spoon_shovel.shells)."
+  },
+  "lessons": [
+    {
+      "id": "tutorial_1",
+      "event": "tutorial_1",
+      "grid": [
+        ".###.",
+        "#####",
+        "#####",
+        ".###."
+      ],
+      "ground": [
+        [
+          ".sss.",
+          "sssss",
+          "sssss",
+          ".sss."
+        ]
+      ],
+      "items": [
+        { "item": "scallop_shell", "x": 2, "y": 1, "rot": 0, "layer": 1, "count": 1 },
+        { "item": "seaweed", "x": 0, "y": 2, "rot": 0, "layer": 1, "count": 1 }
+      ],
+      "hints": 0,
+      "block_home": true,
+      "goals": { "found": { "scallop_shell": 1, "seaweed": 1 } },
+      "reward": { "shells": 12 }
+    },
+    {
+      "id": "tutorial_2",
+      "event": "tutorial_2",
+      "grid": [
+        ".###.",
+        "#####",
+        "#####",
+        "#####",
+        "#####",
+        ".###."
+      ],
+      "ground": [
+        [
+          ".sss.",
+          "ssscc",
+          "ssscc",
+          "ggsss",
+          "ggsss",
+          ".ccc."
+        ]
+      ],
+      "items": [
+        { "item": "spoon", "x": 1, "y": 1, "rot": 0, "layer": 1, "count": 1 },
+        { "item": "rope_scrap", "x": 3, "y": 2, "rot": 0, "layer": 1, "count": 1 },
+        { "item": "tin_can", "x": 0, "y": 3, "rot": 0, "layer": 1, "count": 1 },
+        { "item": "seaweed", "x": 2, "y": 4, "rot": 0, "layer": 1, "count": 1 },
+        { "item": "driftwood", "x": 1, "y": 5, "rot": 0, "layer": 1, "count": 1 }
+      ],
+      "hints": 0,
+      "block_home": true,
+      "goals": { "found": { "spoon": 1, "rope_scrap": 1 } },
+      "reward": { "shells": 8 }
+    },
+    {
+      "id": "tutorial_3",
+      "event": "tutorial_3",
+      "grid": [
+        ".####.",
+        "######",
+        "######",
+        "######",
+        "######",
+        ".####."
+      ],
+      "ground": [
+        [
+          ".ccss.",
+          "cccsss",
+          "cccsss",
+          "ccccss",
+          "cccsss",
+          ".csss."
+        ]
+      ],
+      "items": [
+        { "item": "scallop_shell", "x": 0, "y": 1, "rot": 0, "layer": 1, "count": 1 },
+        { "item": "cork", "x": 4, "y": 2, "rot": 0, "layer": 1, "count": 1 },
+        { "item": "seaweed", "x": 1, "y": 3, "rot": 0, "layer": 1, "count": 1 },
+        { "item": "driftwood", "x": 1, "y": 4, "rot": 0, "layer": 1, "count": 1 }
+      ],
+      "hints": 1,
+      "block_home": false,
+      "goals": { "cleaned": 3 },
+      "reward": { "shells": 10 },
+      "sieve": {
+        "layers_per_fill": 3,
+        "lock_leave": true,
+        "first_loot": [
+          { "item": "sea_glass", "count": 2 },
+          { "item": "ancient_bead", "count": 1 }
+        ]
+      }
+    }
+  ]
+}

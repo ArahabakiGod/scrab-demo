@@ -1,0 +1,15 @@
+{
+  "root": "../../../../..",
+  "project": "client/tools/crab-rig/projects/crab_rig_34.json",
+  "clip": "blink_one_alt",
+  "fps": 24,
+  "loop": false,
+  "interp": "linear",
+  "secondary": false,
+  "poses": [
+    { "t": 0, "label": "покой", "ops": [] },
+    { "dt": 0.09, "label": "левый подмигнул", "ops": [ { "part": "eye_l_pupil", "scale": [1.12, 0.08] } ] },
+    { "dt": 0.22, "label": "пауза", "ops": [] },
+    { "dt": 0.14, "label": "открытие", "ops": [ { "part": "eye_l_pupil", "rest": true } ] }
+  ]
+}

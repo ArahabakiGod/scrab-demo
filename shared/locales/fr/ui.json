@@ -1,0 +1,88 @@
+{
+  "app": {
+    "load_error": "Impossible de charger la sauvegarde : {error}"
+  },
+  "format": {
+    "list_separator": ", "
+  },
+  "nav": {
+    "home": "Maison",
+    "storage": "Réserve",
+    "go_home": "Rentrer",
+    "island": "Île"
+  },
+  "hud": {
+    "level": "Niv. {level}",
+    "settings": "Paramètres",
+    "travel": "Voyage"
+  },
+  "phase": {
+    "dawn": "Aube",
+    "day": "Jour",
+    "dusk": "Crépuscule",
+    "night": "Nuit"
+  },
+  "beach": {
+    "time_left": "encore {h} h {m} min",
+    "time_left_min": "encore {m} min",
+    "zone_locked": "Ouvre au niveau {level}",
+    "zone_quiet": "C'est calme pour l'instant",
+    "site": "{event} · {size}",
+    "cost": "Voyage {travel} · endurance {stamina}",
+    "zone_locked_toast": "Cette zone ouvre au niveau {level}",
+    "zone_idle": "Il ne se passe rien ici pour l'instant",
+    "no_energy": "Pas assez d'énergie de voyage"
+  },
+  "dig": {
+    "stamina": "Endurance : {value} / {max}",
+    "found": "Trouvé : {count}",
+    "hint": "Indice : une case avec une trouvaille va scintiller",
+    "hint_nothing": "Les yeux pédonculés ne voient plus rien",
+    "finish_item_first": "Déterre d'abord la trouvaille en entier",
+    "no_stamina": "Plus d'endurance pour cette sortie"
+  },
+  "sortie": {
+    "empty": "Retour les pinces vides",
+    "carried": "Rapporté {count} : {names}"
+  },
+  "controls": {
+    "choose_title": "Comment diriger le crabe ?",
+    "tap_title": "Toucher",
+    "tap_text": "Touche un endroit et le crabe y va tout seul. Pratique à une main.",
+    "joystick_title": "Joystick",
+    "joystick_text": "Le joystick apparaît là où tu touches l'écran. Pour ceux qui aiment piloter.",
+    "done": "C'est parti",
+    "change_later": "Modifiable à tout moment dans les paramètres."
+  },
+  "settings": {
+    "title": "Paramètres",
+    "controls": "Contrôle du crabe",
+    "language": "Langue",
+    "language_auto": "Langue du système ({language})",
+    "timezone": "Fuseau horaire",
+    "timezone_text": {
+      "one": "{zone}. Le jour, la nuit et la venue des marchands suivent ce fuseau. Modifiable une fois par jour (bientôt).",
+      "other": "{zone}. Le jour, la nuit et la venue des marchands suivent ce fuseau. Modifiable une fois tous les {count} jours (bientôt)."
+    },
+    "reset": "Réinitialiser la progression",
+    "reset_confirm": "Effacer toute la progression ? C'est irréversible.",
+    "close": "Fermer"
+  },
+  "storage": {
+    "title": "Réserve",
+    "empty": "Vide pour l'instant. Va faire un tour à la plage !"
+  },
+  "onboarding": {
+    "storm_title": "La tempête s'est calmée",
+    "storm_text": "Un petit crabe a été rejeté sur le rivage et s'est caché sous un palmier. Comment s'appelle-t-il ?",
+    "name_placeholder": "Nom du crabe",
+    "start": "Commencer",
+    "name_rules": "De {min} à {max} caractères. Le premier changement de nom est gratuit."
+  },
+  "map": {
+    "to_island": "Retour à la carte",
+    "region_go": "Y aller",
+    "region_merchant": "Marchand : {name}",
+    "region_soon": "À venir dans une prochaine mise à jour"
+  }
+}

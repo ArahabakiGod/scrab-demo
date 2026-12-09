@@ -1,0 +1,88 @@
+{
+  "app": {
+    "load_error": "Não foi possível carregar o jogo salvo: {error}"
+  },
+  "format": {
+    "list_separator": ", "
+  },
+  "nav": {
+    "home": "Casa",
+    "storage": "Depósito",
+    "go_home": "Voltar para casa",
+    "island": "Ilha"
+  },
+  "hud": {
+    "level": "Nv. {level}",
+    "settings": "Configurações",
+    "travel": "Viagem"
+  },
+  "phase": {
+    "dawn": "Amanhecer",
+    "day": "Dia",
+    "dusk": "Entardecer",
+    "night": "Noite"
+  },
+  "beach": {
+    "time_left": "faltam {h} h {m} min",
+    "time_left_min": "faltam {m} min",
+    "zone_locked": "Abre no nível {level}",
+    "zone_quiet": "Tudo calmo por enquanto",
+    "site": "{event} · {size}",
+    "cost": "Viagem {travel} · fôlego {stamina}",
+    "zone_locked_toast": "Esta área abre no nível {level}",
+    "zone_idle": "Nada acontecendo aqui por enquanto",
+    "no_energy": "Energia de viagem insuficiente"
+  },
+  "dig": {
+    "stamina": "Fôlego: {value} / {max}",
+    "found": "Encontrado: {count}",
+    "hint": "Dica: uma casa com um achado vai brilhar",
+    "hint_nothing": "Os olhinhos não enxergam mais nada",
+    "finish_item_first": "Primeiro desenterre o achado inteiro",
+    "no_stamina": "Acabou o fôlego desta saída"
+  },
+  "sortie": {
+    "empty": "Voltou de garras vazias",
+    "carried": "Trouxe {count}: {names}"
+  },
+  "controls": {
+    "choose_title": "Como você quer controlar o caranguejo?",
+    "tap_title": "Toque",
+    "tap_text": "Toque em um lugar e o caranguejo vai até lá sozinho. Fácil com uma mão.",
+    "joystick_title": "Joystick",
+    "joystick_text": "O joystick aparece onde você tocar na tela. Para quem gosta de pilotar.",
+    "done": "Pronto",
+    "change_later": "Dá para mudar a qualquer momento nas configurações."
+  },
+  "settings": {
+    "title": "Configurações",
+    "controls": "Controle do caranguejo",
+    "language": "Idioma",
+    "language_auto": "Idioma do sistema ({language})",
+    "timezone": "Fuso horário",
+    "timezone_text": {
+      "one": "{zone}. O dia, a noite e a chegada dos mercadores seguem este fuso. Pode ser trocado uma vez por dia (em breve).",
+      "other": "{zone}. O dia, a noite e a chegada dos mercadores seguem este fuso. Pode ser trocado uma vez a cada {count} dias (em breve)."
+    },
+    "reset": "Apagar progresso",
+    "reset_confirm": "Apagar todo o progresso? Não dá para desfazer.",
+    "close": "Fechar"
+  },
+  "storage": {
+    "title": "Depósito",
+    "empty": "Vazio por enquanto. Dá uma passada na praia!"
+  },
+  "onboarding": {
+    "storm_title": "A tempestade passou",
+    "storm_text": "Um caranguejinho foi parar na areia e se escondeu debaixo de uma palmeira. Qual é o nome dele?",
+    "name_placeholder": "Nome do caranguejo",
+    "start": "Começar",
+    "name_rules": "De {min} a {max} caracteres. A primeira troca de nome é grátis."
+  },
+  "map": {
+    "to_island": "Voltar ao mapa",
+    "region_go": "Ir até lá",
+    "region_merchant": "Comerciante: {name}",
+    "region_soon": "Chegará em uma futura atualização"
+  }
+}

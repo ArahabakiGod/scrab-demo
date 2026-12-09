@@ -1,0 +1,35 @@
+{
+  "default_color": "coral",
+  "default_pack_color": "teal",
+  "colors": [
+    {
+      "id": "coral", "hex": "#fd7448", "hue": null,
+      "tones": { "main": "#fd7448", "light": "#fdbf93", "accent": "#fd9c52", "fang": "#fae7d2", "deep": "#a9442f", "vein": "#e58a6c" }
+    },
+    {
+      "id": "amber", "hex": "#e8b030", "hue": 42,
+      "tones": { "main": "#e8b030", "light": "#f6dc8e", "accent": "#f09a2c", "fang": "#fbf0d2", "deep": "#8c6a1c", "vein": "#d4a846" }
+    },
+    {
+      "id": "rose", "hex": "#ec7fa1", "hue": 338,
+      "tones": { "main": "#ec7fa1", "light": "#fcc4d2", "accent": "#f59a8e", "fang": "#fdeaee", "deep": "#8f4a63", "vein": "#cf84a0" }
+    },
+    {
+      "id": "lavender", "hex": "#a98be0", "hue": 270,
+      "tones": { "main": "#a98be0", "light": "#dccbf3", "accent": "#c58be0", "fang": "#f5eefb", "deep": "#5d4f8a", "vein": "#9a8ccd" }
+    },
+    {
+      "id": "sea", "hex": "#4fb0d6", "hue": 194,
+      "tones": { "main": "#4fb0d6", "light": "#b4e3f0", "accent": "#63d0d6", "fang": "#eaf8fb", "deep": "#2d6a88", "vein": "#5fa9c8" }
+    },
+    {
+      "id": "mint", "hex": "#62c796", "hue": 153,
+      "tones": { "main": "#62c796", "light": "#c2edd0", "accent": "#9ddb7a", "fang": "#f0fbe8", "deep": "#2f7a5a", "vein": "#72b996" }
+    },
+    {
+      "id": "teal", "hex": "#3f9a86", "hue": 172,
+      "tones": { "main": "#3f9a86", "light": "#a8d8c8", "accent": "#6bc28c", "fang": "#eaf6ee", "deep": "#2b6358", "vein": "#5b9d8b" }
+    }
+  ],
+  "gold_tones": { "main": "#f0b429", "light": "#fbe39a", "accent": "#f59f1b", "fang": "#fff3cf", "deep": "#8c6a1c", "vein": "#d4a846" }
+}

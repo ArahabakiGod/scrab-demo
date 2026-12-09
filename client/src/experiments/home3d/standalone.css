@@ -1,0 +1,11 @@
+html,
+body,
+#root {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #f3e3c3;
+  overscroll-behavior: none;
+  user-select: none;
+  -webkit-user-select: none;
+}

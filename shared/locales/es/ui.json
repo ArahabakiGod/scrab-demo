@@ -1,0 +1,88 @@
+{
+  "app": {
+    "load_error": "No se pudo cargar la partida: {error}"
+  },
+  "format": {
+    "list_separator": ", "
+  },
+  "nav": {
+    "home": "Casa",
+    "storage": "Almacén",
+    "go_home": "Volver a casa",
+    "island": "Isla"
+  },
+  "hud": {
+    "level": "Nv. {level}",
+    "settings": "Ajustes",
+    "travel": "Viaje"
+  },
+  "phase": {
+    "dawn": "Amanecer",
+    "day": "Día",
+    "dusk": "Atardecer",
+    "night": "Noche"
+  },
+  "beach": {
+    "time_left": "quedan {h} h {m} min",
+    "time_left_min": "quedan {m} min",
+    "zone_locked": "Se abre en el nivel {level}",
+    "zone_quiet": "Todo tranquilo por ahora",
+    "site": "{event} · {size}",
+    "cost": "Viaje {travel} · aguante {stamina}",
+    "zone_locked_toast": "Esta zona se abre en el nivel {level}",
+    "zone_idle": "Aquí no pasa nada por ahora",
+    "no_energy": "No tienes suficiente energía de viaje"
+  },
+  "dig": {
+    "stamina": "Aguante: {value} / {max}",
+    "found": "Encontrado: {count}",
+    "hint": "Pista: una casilla con un hallazgo empezará a brillar",
+    "hint_nothing": "Los ojitos ya no ven nada más",
+    "finish_item_first": "Primero desentierra el hallazgo entero",
+    "no_stamina": "Se acabó el aguante para esta salida"
+  },
+  "sortie": {
+    "empty": "De vuelta con las pinzas vacías",
+    "carried": "Traído {count}: {names}"
+  },
+  "controls": {
+    "choose_title": "¿Cómo quieres mover al cangrejo?",
+    "tap_title": "Tocando",
+    "tap_text": "Toca un lugar y el cangrejo irá solo. Cómodo con una mano.",
+    "joystick_title": "Joystick",
+    "joystick_text": "El joystick aparece donde toques la pantalla. Para quienes prefieren conducir.",
+    "done": "Listo",
+    "change_later": "Puedes cambiarlo cuando quieras en los ajustes."
+  },
+  "settings": {
+    "title": "Ajustes",
+    "controls": "Control del cangrejo",
+    "language": "Idioma",
+    "language_auto": "Idioma del sistema ({language})",
+    "timezone": "Zona horaria",
+    "timezone_text": {
+      "one": "{zone}. El día, la noche y las visitas de los mercaderes se rigen por ella. Se puede cambiar una vez al día (pronto).",
+      "other": "{zone}. El día, la noche y las visitas de los mercaderes se rigen por ella. Se puede cambiar una vez cada {count} días (pronto)."
+    },
+    "reset": "Borrar progreso",
+    "reset_confirm": "¿Borrar todo el progreso? No se puede deshacer.",
+    "close": "Cerrar"
+  },
+  "storage": {
+    "title": "Almacén",
+    "empty": "Está vacío. ¡Date una vuelta por la playa!"
+  },
+  "onboarding": {
+    "storm_title": "La tormenta ha pasado",
+    "storm_text": "Un cangrejito llegó a la orilla arrastrado por las olas y se escondió bajo una palmera. ¿Cómo se llama?",
+    "name_placeholder": "Nombre del cangrejo",
+    "start": "Empezar",
+    "name_rules": "De {min} a {max} caracteres. El primer cambio de nombre es gratis."
+  },
+  "map": {
+    "to_island": "Volver al mapa",
+    "region_go": "Ir allí",
+    "region_merchant": "Comerciante: {name}",
+    "region_soon": "Llegará en una futura actualización"
+  }
+}

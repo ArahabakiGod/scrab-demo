@@ -1,0 +1,85 @@
+{
+  "app": {
+    "load_error": "저장 데이터를 불러오지 못했어요: {error}"
+  },
+  "format": {
+    "list_separator": ", "
+  },
+  "nav": {
+    "home": "집",
+    "storage": "창고",
+    "go_home": "집으로",
+    "island": "섬"
+  },
+  "hud": {
+    "level": "Lv.{level}",
+    "settings": "설정",
+    "travel": "여행"
+  },
+  "phase": {
+    "dawn": "새벽",
+    "day": "낮",
+    "dusk": "해질녘",
+    "night": "밤"
+  },
+  "beach": {
+    "time_left": "{h}시간 {m}분 남음",
+    "time_left_min": "{m}분 남음",
+    "zone_locked": "Lv.{level}에 열려요",
+    "zone_quiet": "지금은 조용해요",
+    "site": "{event} · {size}",
+    "cost": "여행 {travel} · 체력 {stamina}",
+    "zone_locked_toast": "이 구역은 Lv.{level}에 열려요",
+    "zone_idle": "아직 여기선 아무 일도 없어요",
+    "no_energy": "여행 에너지가 부족해요"
+  },
+  "dig": {
+    "stamina": "체력: {value} / {max}",
+    "found": "발견: {count}",
+    "hint": "힌트: 보물이 묻힌 칸 하나가 반짝여요",
+    "hint_nothing": "눈자루로는 더 이상 아무것도 안 보여요",
+    "finish_item_first": "먼저 보물을 끝까지 파내세요",
+    "no_stamina": "이번 나들이의 체력을 다 썼어요"
+  },
+  "sortie": {
+    "empty": "빈 집게로 돌아왔어요",
+    "carried": "{count}개 가져옴: {names}"
+  },
+  "controls": {
+    "choose_title": "게를 어떻게 조종할까요?",
+    "tap_title": "터치",
+    "tap_text": "원하는 곳을 터치하면 게가 알아서 걸어가요. 한 손으로 편하게.",
+    "joystick_title": "조이스틱",
+    "joystick_text": "화면을 터치한 곳에 조이스틱이 나타나요. 직접 조종하고 싶은 분께.",
+    "done": "완료",
+    "change_later": "설정에서 언제든지 바꿀 수 있어요."
+  },
+  "settings": {
+    "title": "설정",
+    "controls": "게 조작",
+    "language": "언어",
+    "language_auto": "시스템 설정 따르기 ({language})",
+    "timezone": "시간대",
+    "timezone_text": "{zone}. 낮과 밤, 상인 방문은 이 시간대를 따라요. {count}일에 한 번 바꿀 수 있어요(준비 중).",
+    "reset": "진행 상황 초기화",
+    "reset_confirm": "모든 진행 상황을 지울까요? 되돌릴 수 없어요.",
+    "close": "닫기"
+  },
+  "storage": {
+    "title": "창고",
+    "empty": "아직 비어 있어요. 해변에 가 보세요!"
+  },
+  "onboarding": {
+    "storm_title": "폭풍이 잦아들었어요",
+    "storm_text": "작은 게 한 마리가 해변으로 떠밀려 와 야자나무 아래에 숨었어요. 이 아이의 이름은?",
+    "name_placeholder": "게 이름",
+    "start": "시작하기",
+    "name_rules": "{min}~{max}자. 첫 이름 변경은 무료예요."
+  },
+  "map": {
+    "to_island": "지도로 돌아가기",
+    "region_go": "이동하기",
+    "region_merchant": "상인: {name}",
+    "region_soon": "추후 업데이트에서 만나요"
+  }
+}

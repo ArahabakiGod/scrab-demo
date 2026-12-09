@@ -1,0 +1,277 @@
+.photo-mode {
+  --photo-dim: 0.38;
+  --photo-edge: 26px;
+  --photo-grab: 56px;
+  --photo-inset: 10px;
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.photo-frame {
+  position: absolute;
+  box-shadow: 0 0 0 100vmax rgba(20, 14, 8, var(--photo-dim));
+  border-radius: 6px;
+}
+.photo-frame[data-full] { border-radius: 0; box-shadow: none; }
+
+.photo-block {
+  position: absolute;
+  inset: 0;
+  pointer-events: auto;
+  touch-action: none;
+}
+
+.photo-body {
+  position: absolute;
+  inset: 0;
+  pointer-events: auto;
+  touch-action: none;
+}
+
+.photo-edge {
+  position: absolute;
+  pointer-events: auto;
+  touch-action: none;
+}
+.photo-edge.t, .photo-edge.b { left: var(--photo-grab); right: var(--photo-grab); height: var(--photo-edge); cursor: ns-resize; }
+.photo-edge.l, .photo-edge.r { top: var(--photo-grab); bottom: var(--photo-grab); width: var(--photo-edge); cursor: ew-resize; }
+.photo-edge.t { top: 0; }
+.photo-edge.b { bottom: 0; }
+.photo-edge.l { left: 0; }
+.photo-edge.r { right: 0; }
+
+.photo-corner {
+  position: absolute;
+  width: var(--photo-grab);
+  height: var(--photo-grab);
+  pointer-events: auto;
+  touch-action: none;
+}
+.photo-corner::after {
+  content: "";
+  position: absolute;
+  width: 26px;
+  height: 26px;
+  border: 0 solid #fff6e0;
+  filter: drop-shadow(0 1px 0 rgba(40, 25, 15, 0.6));
+}
+.photo-corner.tl { left: 0; top: 0; }
+.photo-corner.tr { right: 0; top: 0; }
+.photo-corner.bl { left: 0; bottom: 0; }
+.photo-corner.br { right: 0; bottom: 0; }
+.photo-corner.tl::after { left: var(--photo-inset); top: var(--photo-inset); border-width: 4px 0 0 4px; border-top-left-radius: 8px; }
+.photo-corner.tr::after { right: var(--photo-inset); top: var(--photo-inset); border-width: 4px 4px 0 0; border-top-right-radius: 8px; }
+.photo-corner.bl::after { left: var(--photo-inset); bottom: var(--photo-inset); border-width: 0 0 4px 4px; border-bottom-left-radius: 8px; }
+.photo-corner.br::after { right: var(--photo-inset); bottom: var(--photo-inset); border-width: 0 4px 4px 0; border-bottom-right-radius: 8px; }
+
+.photo-hint {
+  position: absolute;
+  left: 50%;
+  top: calc(var(--safe-top) + 18px);
+  max-width: calc(100% - 140px);
+  margin: 0;
+  padding: 7px 14px;
+  transform: translateX(-50%);
+  border-radius: 999px;
+  background: rgba(40, 25, 15, 0.72);
+  color: #fff6e0;
+  font-size: 13px;
+  text-align: center;
+  pointer-events: none;
+  animation: photo-hint 0.3s ease-out;
+}
+@keyframes photo-hint {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+.photo-flash {
+  position: absolute;
+  inset: 0;
+  background: #fff;
+  opacity: 0;
+  animation: photo-flash 0.28s ease-out;
+}
+@keyframes photo-flash {
+  0% { opacity: 0.85; }
+  100% { opacity: 0; }
+}
+
+.photo-top {
+  position: absolute;
+  top: calc(var(--safe-top) + 12px);
+  right: calc(var(--safe-right, 0px) + 12px);
+  pointer-events: auto;
+}
+
+.photo-bottom {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: calc(var(--safe-bottom) + 22px);
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  justify-items: center;
+  pointer-events: none;
+}
+.photo-bottom > :first-child { justify-self: start; margin-left: calc(var(--safe-left, 0px) + 24px); }
+.photo-shutter .px-btn {
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+}
+
+.photo-album {
+  width: min(420px, 100%);
+}
+.photo-count {
+  margin: 0 0 8px;
+  opacity: 0.7;
+  text-align: center;
+}
+.photo-empty,
+.photo-full {
+  text-align: center;
+  margin: 14px 4px;
+}
+.photo-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+.photo-thumb {
+  display: grid;
+  gap: 4px;
+}
+.photo-thumb-img {
+  display: block;
+  padding: 0;
+  border: 3px solid #fff6e0;
+  border-radius: 6px;
+  background: rgba(60, 40, 20, 0.18);
+  box-shadow: 0 2px 0 rgba(40, 25, 15, 0.35);
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  cursor: pointer;
+}
+.photo-thumb-img img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.photo-thumb-wait {
+  display: grid;
+  place-items: center;
+  height: 100%;
+  opacity: 0.6;
+}
+.photo-thumb-del {
+  font: inherit;
+  font-size: 12px;
+  padding: 3px 4px;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(60, 40, 20, 0.12);
+  color: inherit;
+  cursor: pointer;
+}
+.photo-thumb-del.armed {
+  background: #b9473c;
+  color: #fff6e0;
+}
+
+.photo-viewer {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  background: rgba(20, 14, 8, 0.82);
+}
+.photo-viewer-card {
+  max-width: 100%;
+  max-height: 100%;
+  padding: 8px 8px 22px;
+  border-radius: 4px;
+  background: #fff6e0;
+  box-shadow: 0 6px 0 rgba(0, 0, 0, 0.35);
+}
+.photo-viewer-card img {
+  display: block;
+  max-width: calc(100vw - 48px);
+  max-height: calc(100vh - 96px);
+  width: auto;
+  height: auto;
+}
+.photo-viewer-wait {
+  display: grid;
+  place-items: center;
+  width: min(240px, calc(100vw - 48px));
+  aspect-ratio: 3 / 4;
+  color: #5a4630;
+}
+.photo-viewer-close {
+  position: absolute;
+  top: calc(var(--safe-top) + 12px);
+  right: calc(var(--safe-right, 0px) + 12px);
+}
+
+.photo-album-btn {
+  display: inline-grid;
+}
+
+.photo-polaroid {
+  --pol-w: 156px;
+  --pol-gap: 16px;
+  --pol-side: 8px;
+  --pol-foot: 34px;
+  position: absolute;
+  z-index: 2;
+  left: 50%;
+  bottom: calc(var(--safe-bottom) + 22px + 76px + var(--pol-gap));
+  width: var(--pol-w);
+  margin-left: calc(var(--pol-w) / -2);
+  box-sizing: border-box;
+  padding: var(--pol-side) var(--pol-side) var(--pol-foot);
+  border: 0;
+  border-radius: 5px;
+  background: #fffaf0;
+  box-shadow: 0 0 0 var(--line) var(--ink), 0 var(--drop) 0 var(--line) var(--ink);
+  filter: drop-shadow(0 8px 8px rgba(20, 10, 4, 0.4));
+  transform: rotate(-3deg);
+  pointer-events: auto;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.photo-polaroid-pic {
+  position: relative;
+  display: block;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  border-radius: 2px;
+  background: #cfcac0;
+  box-shadow: inset 0 0 0 1px rgba(59, 36, 24, 0.35);
+}
+.photo-polaroid-pic img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.photo-polaroid-fog {
+  position: absolute;
+  inset: 0;
+  background: #d9d5cb;
+}
+@media (max-height: 760px) {
+  .photo-polaroid {
+    --pol-w: 128px;
+    --pol-foot: 28px;
+  }
+}

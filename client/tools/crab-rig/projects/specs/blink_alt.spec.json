@@ -1,0 +1,20 @@
+{
+  "root": "../../../../..",
+  "project": "client/tools/crab-rig/projects/crab_rig_34.json",
+  "clip": "blink_alt",
+  "fps": 24,
+  "loop": false,
+  "interp": "linear",
+  "secondary": false,
+  "poses": [
+    { "t": 0, "label": "покой", "ops": [] },
+    { "t": 0.07, "label": "левый закрыт", "ops": [ { "part": "eye_l_pupil", "scale": [1.12, 0.1] } ] },
+    { "t": 0.12, "label": "левый пауза, правый ещё открыт", "ops": [] },
+    { "t": 0.2, "label": "левый открылся, правый закрылся (перекрытие)", "ops": [
+      { "part": "eye_l_pupil", "rest": true },
+      { "part": "eye_r_pupil", "scale": [1.12, 0.1] }
+    ] },
+    { "t": 0.25, "label": "правый пауза", "ops": [] },
+    { "t": 0.37, "label": "правый открылся", "ops": [ { "part": "eye_r_pupil", "rest": true } ] }
+  ]
+}

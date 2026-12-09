@@ -1,0 +1,134 @@
+{
+  "version": 1,
+  "resources": {
+    "shells":         { "name": "Блёстки",              "kind": "soft" },
+    "pearls":         { "name": "Самоцветы",               "kind": "premium" },
+    "travel_energy":  { "name": "Энергия путешествий",  "kind": "energy" }
+  },
+  "crab_level": {
+    "max_level": 50,
+    "xp_to_next_formula": "round(776 + 47 * level^0.6)",
+    "xp_sources": {
+      "sortie":                  { "xp": 20, "min_digs": 1 },
+      "clean_site":              { "by_size": { "small": 14, "medium": 24, "large": 40 } },
+      "find_by_rarity":          { "common": 3, "uncommon": 8, "rare": 22, "epic": 60, "legendary": 180 },
+      "first_discovery_mult":    3,
+      "set_completed":           200,
+      "item_donated_to_set":     10
+    },
+    "tiers": [
+      { "id": "common",    "from_level": 1 },
+      { "id": "uncommon",  "from_level": 10 },
+      { "id": "rare",      "from_level": 20 },
+      { "id": "epic",      "from_level": 30 },
+      { "id": "legendary", "from_level": 40 }
+    ],
+    "every_level": { "shells_formula": "50 * level" },
+    "every_5_levels": { "pearls": 10 },
+    "rewards": [
+      { "level": 2,  "profile": ["frame_shell"], "shells": 100 },
+      { "level": 3,  "unlock": ["zone:tide_pools", "feature:friends", "feature:home_visits"], "shells": 100 },
+      { "level": 4,  "items": ["cos_straw_hat"], "profile": ["title_digger"] },
+      { "level": 5,  "unlock": ["feature:mailbox"], "profile": ["badge_mailbox"] },
+      { "level": 6,  "unlock": ["zone:dunes"], "profile": ["bg_sunset"] },
+      { "level": 7,  "items": ["decor_leaf_hammock"] },
+      { "level": 8,  "unlock": ["zone:old_pier"], "shells": 200 },
+      { "level": 9,  "profile": ["title_treasure_hunter"] },
+      { "level": 10, "unlock": ["home:driftwood_hut"], "profile": ["frame_driftwood"], "shells": 200 },
+      { "level": 12, "unlock": ["zone:far_cape"], "items": ["cos_explorer_hat"] },
+      { "level": 14, "profile": ["bg_night_beach", "title_collector"] },
+      { "level": 15, "unlock": ["home:rock_grotto"], "items": ["decor_trophy_shell"] },
+      { "level": 18, "profile": ["frame_pearl"], "shells": 300 },
+      { "level": 20, "unlock": ["home:old_boat"], "items": ["cos_golden_claws"], "profile": ["title_beach_legend"] },
+      { "level": 25, "items": ["decor_crab_statue"], "profile": ["bg_underwater"] },
+      { "level": 30, "unlock": ["home:lighthouse_cellar"], "profile": ["frame_star"] },
+      { "level": 40, "unlock": ["home:giant_shell"], "profile": ["title_scrap_king", "bg_starry_sky"] },
+      { "level": 50, "profile": ["frame_legendary", "badge_max_level"] }
+    ]
+  },
+  "home_edit": { "scale": [0.6, 1.6], "min_cm": 1.5, "grid_cm": 5, "grid_angle": 15, "floor_cut": 0.5, "max_ops": 300, "undo_depth": 50, "max_items": 150, "max_anims": 30 },
+  "gear": { "slot_levels": [1, 5, 12, 20] },
+  "home_fun": { "feed_cooldown_h": 4, "postcard": { "max_lines": 3, "max_stamps": 3 }, "photos": { "max": 24, "width": 1024, "max_kb": 160 } },
+  "homes": [
+    { "id": "dune_burrow", "name": "Норка в дюне", "unlock_level": 1, "cost": null,
+      "doorbell": "shell_chime", "floor": [120, 60], "wall_cm": 60, "shelves": [{ "x0": 1, "x1": 29.8, "h": 37, "depth": 5 }, { "x0": 46.4, "x1": 87.1, "h": 31.2, "depth": 5.3 }, { "x0": 71.1, "x1": 108.1, "h": 19.5, "depth": 6.8 }],
+      "bonus": null,
+      "desc": "Пещерка в дюне прямо под корнями старого дерева: корни держат свод и растут из стен полками, внутри прохладно. Длинная, есть где развернуться." },
+    { "id": "driftwood_hut", "name": "Шалаш из плавника", "unlock_level": 10,
+      "cost": { "shells": 3000, "materials": { "driftwood": 20, "rope_scrap": 10, "fishing_net_scrap": 6 } },
+      "doorbell": "wood_knock", "floor": [80, 60], "wall_cm": 55, "shelves": [{ "x0": 9.1, "x1": 52.9, "h": 25.4, "depth": 5 }],
+      "bonus": { "stat": "travel_max", "value": 1 },
+      "desc": "Настоящий дом из выброшенных морем коряг. Внутри пахнет солью и приключениями." },
+    { "id": "rock_grotto", "name": "Грот в скалах", "unlock_level": 15,
+      "cost": { "shells": 8000, "materials": { "brick_shard": 15, "sea_glass": 8, "pearl": 1 } },
+      "doorbell": "stone_drip", "floor": [90, 60], "wall_cm": 55, "shelves": [{ "x0": 20.1, "x1": 67.5, "h": 17.7, "depth": 6 }, { "x0": 75.3, "x1": 89, "h": 26.6, "depth": 6 }, { "x0": 1, "x1": 29.1, "h": 36.2, "depth": 6 }, { "x0": 36.9, "x1": 67.5, "h": 48.8, "depth": 6 }],
+      "bonus": { "stat": "event_weight", "target": "low_tide", "value": 1.2 },
+      "desc": "Прохладная пещерка со своей маленькой приливной лужей у входа." },
+    { "id": "old_boat", "name": "Перевёрнутая лодка", "unlock_level": 20,
+      "cost": { "shells": 15000, "materials": { "driftwood": 30, "canvas_scrap": 10, "rusty_nail": 20 } },
+      "doorbell": "boat_bell", "floor": [100, 60], "wall_cm": 55, "shelves": [{ "x0": 17.9, "x1": 82.1, "h": 20.1, "depth": 5 }, { "x0": 17.9, "x1": 82.1, "h": 36.5, "depth": 5 }, { "x0": 17.9, "x1": 82.1, "h": 52.6, "depth": 5 }],
+      "bonus": { "stat": "event_weight", "target": "fishermen", "value": 1.2 },
+      "desc": "Старая рыбацкая лодка вверх дном. Просторно, а в щели днища видно звёзды." },
+    { "id": "lighthouse_cellar", "name": "Подвал старого маяка", "unlock_level": 30,
+      "cost": { "shells": 40000, "materials": { "brick_shard": 40, "gear": 10, "copper_wire": 10 } },
+      "doorbell": "brass_bell", "floor": [110, 60], "wall_cm": 55, "shelves": [{ "x0": 23.4, "x1": 86.4, "h": 18.7, "depth": 5 }, { "x0": 4.9, "x1": 104.4, "h": 24.8, "depth": 5 }, { "x0": 22.9, "x1": 87.1, "h": 36.5, "depth": 5 }],
+      "bonus": { "stat": "night_event_weight", "value": 1.2 },
+      "desc": "Под заброшенным маяком. По ночам сверху пробивается свет, если починить лампу." },
+    { "id": "giant_shell", "name": "Раковина великана", "unlock_level": 40,
+      "cost": { "shells": 100000, "materials": { "pearl": 10, "nautilus_shell": 1, "moon_stone": 1 } },
+      "doorbell": "conch_hum", "floor": [120, 60], "wall_cm": 55, "shelves": [{ "x0": 11.1, "x1": 29.9, "h": 9.7, "depth": 5 }, { "x0": 89.6, "x1": 108.2, "h": 9.7, "depth": 5 }, { "x0": 27.9, "x1": 92.1, "h": 18.5, "depth": 5 }, { "x0": 9.9, "x1": 29.9, "h": 25, "depth": 5 }, { "x0": 89.6, "x1": 109.4, "h": 25, "depth": 5 }, { "x0": 27.4, "x1": 92.1, "h": 36.5, "depth": 5 }],
+      "bonus": { "stat": "rare_chance", "value": 0.03 },
+      "desc": "Огромная древняя раковина с перламутровыми залами. Легенда пляжа." }
+  ],
+  "relocation": {
+    "rules": "Купленные дома остаются у игрока навсегда. Переезд между своими домами бесплатный, раз в 24 часа. Расстановка декора сохраняется отдельно для каждого дома, декор, не уместившийся в новом доме, уходит на склад."
+  },
+  "journal": {
+    "rules": {
+      "sections": "Разделы дневника. Запись открывается, когда краб впервые встречает вещь: подобрал предмет, ударил по породе, познакомился с NPC, впервые сходил на вылазку в регион острова (заметка региона — journal в hub.json). Неоткрытое видно силуэтом.",
+      "rewards": "at — доля открытых записей раздела (0..1), награда забирается кнопкой в разделе. Эксклюзивы дневника (exclusive: journal) в подсчёт не входят."
+    },
+    "sections": [
+      { "id": "items", "rewards": [
+        { "at": 0.25, "shells": 200 },
+        { "at": 0.5,  "pearls": 15, "shells": 200 },
+        { "at": 0.75, "shells": 800 },
+        { "at": 1,    "pearls": 100 }
+      ] },
+      { "id": "ground", "rewards": [
+        { "at": 1, "shells": 250 }
+      ] },
+      { "id": "npc", "rewards": [
+        { "at": 1, "pearls": 20 }
+      ] },
+      { "id": "region", "rewards": [
+        { "at": 0.25, "shells": 300 },
+        { "at": 0.5,  "pearls": 15 },
+        { "at": 1,    "pearls": 50 }
+      ] }
+    ],
+    "npcs": [
+      { "id": "pelican", "name": "Петрос", "species": "Пеликан",
+        "journal": "Петрос. Лучший друг и самый вместительный клюв на пляже. Уносит домой всё, что краб нашёл за вылазку. Однажды унёс и меня. Говорит, случайно." },
+      { "id": "otter", "name": "Варвара", "species": "Калан, мастерица на все лапы",
+        "personality": "Добродушная и деятельная. Мастерит из найденного хлама, ничего не выбрасывает. Чинит, пока болтает, болтает, пока чинит. Зовёт краба «клешнястый».",
+        "greeting": "Заплывай, клешнястый! Показывай, что притащил: из любого хлама что-нибудь да смастерим.",
+        "journal": "Варвара. Мастерица на все лапы: из гвоздя и верёвки сделает кирку, из крышечек корону. Работает лёжа на спине, наковальня у неё плоский камень на животе. Любимый камушек носит в кармашке под мышкой и никому не даёт даже подержать. Я просил." }
+    ]
+  },
+  "daily_roulette": {
+    "free_spins_per_day": 1,
+    "ad_spins_per_day": 1,
+    "paid_spins": false,
+    "segments": [
+      { "reward": { "shells": 100 },          "weight": 25 },
+      { "reward": { "shells": 250 },          "weight": 15 },
+      { "reward": { "travel_energy": 2 },     "weight": 15 },
+      { "reward": { "shells": 150 },     "weight": 14 },
+      { "reward": { "item": "con_soda" },     "weight": 12 },
+      { "reward": { "item": "con_lucky_shell" }, "weight": 8 },
+      { "reward": { "shells": 400 },     "weight": 6 },
+      { "reward": { "pearls": 5 },            "weight": 5 }
+    ]
+  }
+}

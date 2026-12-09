@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "rules": {
+    "optional": "Реклама только по желанию и только за награду (GDD 13): игрок сам жмёт кнопку и сам получает приз. Баннеров и принудительной рекламы нет.",
+    "daily": "daily — места рекламы с суточным лимитом (сброс в 06:00 по поясу игрока, как у магазина). id места это ключ счётчика в save.ads.watched. section — раздел магазина (shop.json), где живёт карточка «Бесплатно». grant — награда за один просмотр: pearls, shells, travel_energy (сверх максимума можно). Числа награды это баланс, крутить здесь.",
+    "supply": "supply — расходники за рекламу на вылазке: по одному просмотру на каждый вид за вылазку, действует сразу. items — какие расходники предлагаем; у каждого effect.stat должен быть одним из sortie_stamina_now, travel_energy (остальные эффекты пока не сделаны, валидатор не пустит)."
+  },
+  "daily": [
+    { "id": "pearls",        "section": "pearls", "limit": 2, "grant": { "pearls": 5 } },
+    { "id": "shells",        "section": "shells", "limit": 2, "grant": { "shells": 200 } },
+    { "id": "travel_energy", "section": "energy", "limit": 3, "grant": { "travel_energy": 2 } }
+  ],
+  "supply": {
+    "items": ["con_seaweed_snack", "con_soda", "con_travel_tea"]
+  }
+}

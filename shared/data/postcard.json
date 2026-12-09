@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "notation": "Надпись на открытке в доме (GDD 7.3.6): игрок собирает её из готовых фраз (phrases: id и русский text, переводы в locales/<lang>/content.json → postcard.phrase.<id>) и штампов (stamps: id, name и картинка stamp_<id>.png в public/art/<стиль>/ui/). Свободного текста нет: гости видят надпись, модерация не нужна. Пределы — progression.json → home_fun.postcard.",
+  "phrases": [
+    { "id": "hello", "text": "Привет из норки!" },
+    { "id": "miss_you", "text": "Скучаю по морю." },
+    { "id": "sea_hi", "text": "Море передаёт привет" },
+    { "id": "tea", "text": "Заходи на чай с водорослями" },
+    { "id": "wish", "text": "Жаль, что тебя нет рядом" },
+    { "id": "sunny", "text": "Погода: клешни вверх!" },
+    { "id": "sand", "text": "Весь песок уже в домике" },
+    { "id": "found", "text": "Нашёл что-то блестящее!" },
+    { "id": "tide", "text": "Прилив был, отлив будет" },
+    { "id": "cozy", "text": "Тут тепло и уютно" },
+    { "id": "crab_hug", "text": "Обнимаю клешнями!" },
+    { "id": "come_over", "text": "Заглядывай в гости" },
+    { "id": "shrimp", "text": "Креветка тоже кланяется" },
+    { "id": "stars", "text": "Ночью тут видно звёзды" },
+    { "id": "shell_ear", "text": "Ракушка шепчет о тебе" },
+    { "id": "see_soon", "text": "До скорой встречи на пляже" }
+  ],
+  "stamps": [
+    { "id": "heart", "name": "Сердечко" },
+    { "id": "shell", "name": "Ракушка" },
+    { "id": "star", "name": "Звезда" },
+    { "id": "sun", "name": "Солнышко" },
+    { "id": "wave", "name": "Волна" },
+    { "id": "crab", "name": "Краб" },
+    { "id": "anchor", "name": "Якорь" },
+    { "id": "flower", "name": "Цветок" }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "rules": {
+    "money": "За деньги (GDD 13) продаются только пакеты самоцветов и разовые наборы (products). Цену игроку показывает магазин платформы (Google Play) в его валюте; price_hint — запасная цена в долларах для dev и пока магазин платформы недоступен. sku — id товара в консоли Google Play: после выпуска не менять.",
+    "pearls": "За самоцветы (offers): энергия путешествий, припасы, блёстки. cost — цена в самоцветах. daily — сколько раз за игровой день (сброс в 06:00 по поясу игрока); нет поля — без лимита.",
+    "once": "once: true — купить можно один раз за всю игру.",
+    "grant": "Что получает игрок: pearls, shells, travel_energy (сверх максимума можно: не срезается, но и не восстанавливается), items (id → штук, каждая штука со своими приметами).",
+    "never": "Не продаём: лутбоксы и случайные призы, вращения рулетки, легендарки и эксклюзивы (exclusive). Валидатор это проверяет."
+  },
+  "sections": [
+    { "id": "pearls",   "name": "Самоцветы" },
+    { "id": "energy",   "name": "Энергия" },
+    { "id": "supplies", "name": "Припасы" },
+    { "id": "shells",   "name": "Блёстки" }
+  ],
+  "products": [
+    { "id": "starter_pack", "section": "pearls", "sku": "scrab_starter_pack", "price_hint": 1.99, "once": true,
+      "grant": { "pearls": 120, "travel_energy": 5, "items": { "con_soda": 3, "con_lucky_shell": 1 } },
+      "name": "Набор новосёла", "desc": "Только один раз: самоцветы, энергия и гостинцы в дорогу. Бабуля Панцирина одобряет." },
+    { "id": "pearls_pinch", "section": "pearls", "sku": "scrab_pearls_80", "price_hint": 0.99,
+      "grant": { "pearls": 80 },
+      "name": "Горсть самоцветов" },
+    { "id": "pearls_pouch", "section": "pearls", "sku": "scrab_pearls_260", "price_hint": 2.99,
+      "grant": { "pearls": 260 },
+      "name": "Мешочек самоцветов" },
+    { "id": "pearls_box", "section": "pearls", "sku": "scrab_pearls_480", "price_hint": 4.99, "badge": "popular",
+      "grant": { "pearls": 480 },
+      "name": "Шкатулка самоцветов" },
+    { "id": "pearls_hoard", "section": "pearls", "sku": "scrab_pearls_1050", "price_hint": 9.99, "badge": "best",
+      "grant": { "pearls": 1050 },
+      "name": "Клад самоцветов", "desc": "Целый сундук. Краб пересчитывает его уже третий час." }
+  ],
+  "offers": [
+    { "id": "tutorial_gift", "section": "energy", "cost": 0, "once": true, "tutorial": true,
+      "grant": { "travel_energy": 3 },
+      "name": "Подарок от Петроса", "desc": "+3 Энергии путешествий: ровно столько ты потратил на первые вылазки. Единственный раз, дальше энергия восстанавливается сама или берётся в Лавке." },
+    { "id": "energy_gust", "section": "energy", "cost": 10, "daily": 5,
+      "grant": { "travel_energy": 2 },
+      "name": "Попутный ветер", "desc": "+2 Энергии путешествий: хватит на маленькую вылазку." },
+    { "id": "energy_tide", "section": "energy", "cost": 20, "daily": 2,
+      "grant": { "travel_energy": 5 },
+      "name": "Большой прилив", "desc": "+5 Энергии путешествий сразу. Можно сверх максимума." },
+
+    { "id": "supply_snacks", "section": "supplies", "cost": 8, "daily": 3,
+      "grant": { "items": { "con_seaweed_snack": 5 } },
+      "name": "Связка батончиков" },
+    { "id": "supply_soda", "section": "supplies", "cost": 12, "daily": 3,
+      "grant": { "items": { "con_soda": 3 } },
+      "name": "Три газировки" },
+    { "id": "supply_tea", "section": "supplies", "cost": 12, "daily": 2,
+      "grant": { "items": { "con_travel_tea": 2 } },
+      "name": "Чайная пара" },
+    { "id": "supply_chart", "section": "supplies", "cost": 15, "daily": 1,
+      "grant": { "items": { "con_tide_chart": 1 } },
+      "name": "Свежая таблица приливов" },
+    { "id": "supply_lucky", "section": "supplies", "cost": 25, "daily": 1,
+      "grant": { "items": { "con_lucky_shell": 1 } },
+      "name": "Счастливая ракушка" },
+
+    { "id": "shells_handful", "section": "shells", "cost": 10,
+      "grant": { "shells": 300 },
+      "name": "Пригоршня блёсток" },
+    { "id": "shells_jar", "section": "shells", "cost": 30,
+      "grant": { "shells": 1000 },
+      "name": "Баночка блёсток" },
+    { "id": "shells_barrel", "section": "shells", "cost": 90,
+      "grant": { "shells": 3300 },
+      "name": "Бочонок блёсток", "desc": "Блестит так, что чайки щурятся." }
+  ]
+}

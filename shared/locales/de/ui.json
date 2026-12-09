@@ -1,0 +1,88 @@
+{
+  "app": {
+    "load_error": "Spielstand konnte nicht geladen werden: {error}"
+  },
+  "format": {
+    "list_separator": ", "
+  },
+  "nav": {
+    "home": "Zuhause",
+    "storage": "Lager",
+    "go_home": "Nach Hause",
+    "island": "Insel"
+  },
+  "hud": {
+    "level": "St. {level}",
+    "settings": "Einstellungen",
+    "travel": "Reise"
+  },
+  "phase": {
+    "dawn": "Morgengrauen",
+    "day": "Tag",
+    "dusk": "Abenddämmerung",
+    "night": "Nacht"
+  },
+  "beach": {
+    "time_left": "noch {h} Std. {m} Min.",
+    "time_left_min": "noch {m} Min.",
+    "zone_locked": "Ab Stufe {level}",
+    "zone_quiet": "Noch ist es ruhig",
+    "site": "{event} · {size}",
+    "cost": "Reise {travel} · Ausdauer {stamina}",
+    "zone_locked_toast": "Diese Zone öffnet ab Stufe {level}",
+    "zone_idle": "Hier passiert gerade nichts",
+    "no_energy": "Nicht genug Reiseenergie"
+  },
+  "dig": {
+    "stamina": "Ausdauer: {value} / {max}",
+    "found": "Gefunden: {count}",
+    "hint": "Hinweis: Ein Feld mit einem Fund fängt an zu glitzern",
+    "hint_nothing": "Die Stielaugen sehen nichts mehr",
+    "finish_item_first": "Grab den Fund erst ganz aus",
+    "no_stamina": "Die Ausdauer für diesen Ausflug ist aufgebraucht"
+  },
+  "sortie": {
+    "empty": "Mit leeren Scheren zurück",
+    "carried": "Mitgebracht: {count} – {names}"
+  },
+  "controls": {
+    "choose_title": "Wie willst du die Krabbe steuern?",
+    "tap_title": "Antippen",
+    "tap_text": "Tipp auf eine Stelle, und die Krabbe läuft von selbst hin. Bequem mit einer Hand.",
+    "joystick_title": "Joystick",
+    "joystick_text": "Der Joystick erscheint dort, wo du den Bildschirm berührst. Für alle, die gern selbst lenken.",
+    "done": "Fertig",
+    "change_later": "Kann jederzeit in den Einstellungen geändert werden."
+  },
+  "settings": {
+    "title": "Einstellungen",
+    "controls": "Krabbensteuerung",
+    "language": "Sprache",
+    "language_auto": "Systemsprache ({language})",
+    "timezone": "Zeitzone",
+    "timezone_text": {
+      "one": "{zone}. Tag, Nacht und Händlerbesuche richten sich danach. Änderbar einmal pro Tag (bald).",
+      "other": "{zone}. Tag, Nacht und Händlerbesuche richten sich danach. Änderbar einmal alle {count} Tage (bald)."
+    },
+    "reset": "Fortschritt zurücksetzen",
+    "reset_confirm": "Den gesamten Fortschritt löschen? Das kann nicht rückgängig gemacht werden.",
+    "close": "Schließen"
+  },
+  "storage": {
+    "title": "Lager",
+    "empty": "Noch leer. Ab an den Strand!"
+  },
+  "onboarding": {
+    "storm_title": "Der Sturm hat sich gelegt",
+    "storm_text": "Eine kleine Krabbe wurde an den Strand gespült und hat sich unter einer Palme versteckt. Wie heißt sie?",
+    "name_placeholder": "Name der Krabbe",
+    "start": "Los geht's",
+    "name_rules": "{min} bis {max} Zeichen. Die erste Umbenennung ist kostenlos."
+  },
+  "map": {
+    "to_island": "Zur Karte",
+    "region_go": "Hingehen",
+    "region_merchant": "Händler: {name}",
+    "region_soon": "Kommt mit einem künftigen Update"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "room": { "width": 76, "depth": 62, "height": 42 },
+  "shelf": { "x": -18, "y": 26, "z": -27, "width": 28, "depth": 8 },
+  "walk": { "speed": 22, "radius": 2.8, "height": 7, "spriteWidth": 15.3 },
+  "items": {
+    "table": {
+      "itemId": "decor_driftwood_table", "modes": ["stand"], "surfaces": ["floor"],
+      "support": { "stand": [34, 20] }, "top": { "width": 34, "depth": 20, "height": 18 },
+      "bodies": { "stand": [
+        { "center": [0, 16.8, 0], "size": [34, 2.4, 20] },
+        { "center": [-13, 7.8, -7], "size": [3.4, 15.6, 3.4] },
+        { "center": [13, 7.8, -7], "size": [3.4, 15.6, 3.4] },
+        { "center": [-13, 7.8, 7], "size": [3.4, 15.6, 3.4] },
+        { "center": [13, 7.8, 7], "size": [3.4, 15.6, 3.4] }
+      ] }
+    },
+    "chair": {
+      "itemId": "decor_stick_chair", "modes": ["stand"], "surfaces": ["floor"],
+      "support": { "stand": [12, 16] },
+      "bodies": { "stand": [{ "center": [0, 7, 0], "size": [12, 14, 16] }] }
+    },
+    "bottle": {
+      "itemId": "decor_blue_bottle", "modes": ["stand", "lay"], "surfaces": ["floor", "table", "shelf"],
+      "support": { "stand": [4, 4], "lay": [10, 4] },
+      "bodies": {
+        "stand": [{ "center": [0, 5, 0], "size": [4, 10, 4] }],
+        "lay": [{ "center": [0, 2, 0], "size": [10, 4, 4] }]
+      }
+    },
+    "bucket": {
+      "itemId": "decor_toy_bucket", "modes": ["stand", "lay"], "surfaces": ["floor", "table", "shelf"],
+      "support": { "stand": [9, 9], "lay": [10, 9] },
+      "bodies": {
+        "stand": [{ "center": [0, 5, 0], "size": [9, 10, 9] }],
+        "lay": [{ "center": [0, 4.5, 0], "size": [10, 9, 9] }]
+      }
+    },
+    "rug": {
+      "itemId": "decor_sail_rug", "modes": ["lay"], "surfaces": ["floor"],
+      "support": { "lay": [32, 24] },
+      "bodies": { "lay": [] }
+    },
+    "frame": {
+      "itemId": "decor_picture_frame", "modes": ["stand", "hang"], "surfaces": ["floor", "table", "shelf", "wall"],
+      "support": { "stand": [13, 3], "hang": [13, 11] },
+      "bodies": {
+        "stand": [{ "center": [0, 5.5, 0], "size": [13, 11, 2] }],
+        "hang": [{ "center": [0, 0, 0.7], "size": [13, 11, 1.4] }]
+      }
+    }
+  },
+  "initial": [
+    { "id": "rug", "mode": "lay", "surface": "floor", "x": 0, "z": 10, "angle": -8 },
+    { "id": "table", "mode": "stand", "surface": "floor", "x": -12, "z": -7, "angle": -8 },
+    { "id": "chair", "mode": "stand", "surface": "floor", "x": 20, "z": 9, "angle": -20 },
+    { "id": "bottle", "mode": "stand", "surface": "table", "x": -5, "z": -2, "angle": 0 },
+    { "id": "bucket", "mode": "stand", "surface": "floor", "x": -23, "z": 21, "angle": 10 },
+    { "id": "frame", "mode": "hang", "surface": "wall", "x": 19, "z": 28, "angle": -5 }
+  ]
+}

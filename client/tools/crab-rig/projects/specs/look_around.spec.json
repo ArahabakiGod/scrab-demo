@@ -1,0 +1,47 @@
+{
+  "root": "../../../../..",
+  "project": "client/tools/crab-rig/projects/crab_rig_34.json",
+  "clip": "look_around",
+  "fps": 24,
+  "loop": false,
+  "interp": "cubic",
+  "secondary": { "lift": 0 },
+  "poses": [
+    { "t": 0, "label": "покой", "ops": [] },
+    { "dt": 0.14, "label": "влево (оба зрачка у левого края)", "ops": [
+      { "part": "eye_l_pupil", "x": -1, "y": 0 }, { "part": "eye_r_pupil", "x": -20, "y": 0 },
+      { "part": "eye_l", "rot": -5 }, { "part": "eye_r", "rot": -5 },
+      { "part": "shell", "rot": -2.5, "move": [-3, 0] }
+    ] },
+    { "dt": 0.45, "label": "остановка", "ops": [] },
+    { "dt": 0.16, "label": "вправо (оба зрачка у правого края)", "ops": [
+      { "part": "eye_l_pupil", "x": 18, "y": 0 }, { "part": "eye_r_pupil", "x": 1, "y": 0 },
+      { "part": "eye_l", "rot": 6 }, { "part": "eye_r", "rot": 6 },
+      { "part": "shell", "rot": 3, "move": [3, 0] }
+    ] },
+    { "dt": 0.4, "label": "остановка", "ops": [] },
+    { "dt": 0.14, "label": "вверх (зрачки к середине и вверх)", "ops": [
+      { "part": "eye_l_pupil", "x": 9, "y": -5 }, { "part": "eye_r_pupil", "x": -10, "y": -5 },
+      { "part": "eye_l", "rest": true }, { "part": "eye_r", "rest": true },
+      { "part": "shell", "rot": 0, "move": [0, -2] }
+    ] },
+    { "dt": 0.35, "label": "остановка", "ops": [] },
+    { "dt": 0.12, "label": "быстро вверх-влево", "ops": [
+      { "part": "eye_l_pupil", "x": -1, "y": -5 }, { "part": "eye_r_pupil", "x": -20, "y": -5 },
+      { "part": "eye_l", "rot": -4 }, { "part": "eye_r", "rot": -4 },
+      { "part": "shell", "rot": -2, "move": [-2, -1.5] }
+    ] },
+    { "dt": 0.25, "label": "остановка", "ops": [] },
+    { "dt": 0.14, "label": "вниз-вправо", "ops": [
+      { "part": "eye_l_pupil", "x": 18, "y": 9 }, { "part": "eye_r_pupil", "x": 1, "y": 9 },
+      { "part": "eye_l", "rot": 3 }, { "part": "eye_r", "rot": 3 },
+      { "part": "shell", "rot": 2, "move": [2, 1.5] }
+    ] },
+    { "dt": 0.4, "label": "остановка", "ops": [] },
+    { "dt": 0.35, "label": "возврат в исходное", "ops": [
+      { "part": "eye_l_pupil", "rest": true }, { "part": "eye_r_pupil", "rest": true },
+      { "part": "eye_l", "rest": true }, { "part": "eye_r", "rest": true },
+      { "part": "shell", "rest": true }
+    ] }
+  ]
+}

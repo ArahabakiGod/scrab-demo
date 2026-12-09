@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Scrab</string>
+    <string name="title_activity_main">Scrab</string>
+    <string name="package_name">com.scrab.game</string>
+    <string name="custom_url_scheme">com.scrab.game</string>
+</resources>

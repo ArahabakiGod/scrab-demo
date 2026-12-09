@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "notation": {
+    "achievements": "Ачивки (shared/src/achievements.ts). metric — что считается (список в achievements.ts → METRICS: по сохранению или по счётчикам save.stats), tiers — ступени по возрастанию: at — сколько нужно, reward — награда ступени (shells, pearls, items — вещи exclusive: achievement или обычные, profile — косметика мини-профиля). Ступени забираются кнопкой по порядку, достигнутые сразу. name — название, desc — что сделать, {count} подставляется числом ступени.",
+    "tiers": "Ступени зовутся бронза, серебро, золото (achievement_tiers в ui.json); одна ступень — просто «получено»."
+  },
+  "achievements": [
+    {
+      "id": "digger", "name": "Копатель", "desc": "Пробей {count} слоёв породы", "metric": "layers",
+      "tiers": [{ "at": 200, "reward": { "shells": 150 } }, { "at": 2000, "reward": { "shells": 500 } }, { "at": 10000, "reward": { "pearls": 15, "items": ["decor_golden_shovel"] } }]
+    },
+    {
+      "id": "explorer", "name": "Непоседа", "desc": "Сходи на {count} вылазок", "metric": "sorties",
+      "tiers": [{ "at": 10, "reward": { "shells": 100 } }, { "at": 100, "reward": { "shells": 400 } }, { "at": 500, "reward": { "pearls": 20 } }]
+    },
+    {
+      "id": "finder", "name": "Находчивый", "desc": "Принеси домой {count} находок", "metric": "finds",
+      "tiers": [{ "at": 50, "reward": { "shells": 150 } }, { "at": 500, "reward": { "shells": 500 } }, { "at": 2500, "reward": { "pearls": 20 } }]
+    },
+    {
+      "id": "clean_sweep", "name": "Ничего не забыл", "desc": "Найди все находки на {count} местах", "metric": "sites_cleared",
+      "tiers": [{ "at": 5, "reward": { "shells": 150 } }, { "at": 25, "reward": { "shells": 400 } }, { "at": 100, "reward": { "pearls": 15 } }]
+    },
+    {
+      "id": "naturalist", "name": "Натуралист", "desc": "Открой в дневнике {count} находок", "metric": "discovered",
+      "tiers": [{ "at": 25, "reward": { "shells": 150 } }, { "at": 60, "reward": { "shells": 400 } }, { "at": 120, "reward": { "pearls": 25 } }]
+    },
+    {
+      "id": "first_legendary", "name": "Первая легенда", "desc": "Найди легендарную вещь", "metric": "legendary_found",
+      "tiers": [{ "at": 1, "reward": { "pearls": 10, "profile": ["badge_first_legendary"] } }]
+    },
+    {
+      "id": "collector", "name": "Хранитель коллекций", "desc": "Собери {count} коллекций", "metric": "sets_completed",
+      "tiers": [{ "at": 1, "reward": { "shells": 200 } }, { "at": 3, "reward": { "pearls": 15 } }, { "at": 6, "reward": { "pearls": 30, "profile": ["badge_all_sets"] } }]
+    },
+    {
+      "id": "best_friends", "name": "Свой среди торговцев", "desc": "Подружись до 3 уровня с {count} торговцами", "metric": "merchant_friends",
+      "tiers": [{ "at": 1, "reward": { "shells": 150 } }, { "at": 3, "reward": { "shells": 400 } }, { "at": 6, "reward": { "pearls": 20 } }]
+    },
+    {
+      "id": "trader", "name": "Деловой краб", "desc": "Выручи у торговцев {count} блёсток", "metric": "shells_earned",
+      "tiers": [{ "at": 1000, "reward": { "shells": 100 } }, { "at": 10000, "reward": { "shells": 500 } }, { "at": 50000, "reward": { "pearls": 20 } }]
+    },
+    {
+      "id": "craftsman", "name": "Золотые клешни", "desc": "Закажи в мастерской {count} вещей", "metric": "crafted",
+      "tiers": [{ "at": 5, "reward": { "shells": 100 } }, { "at": 25, "reward": { "shells": 300 } }, { "at": 100, "reward": { "pearls": 15 } }]
+    },
+    {
+      "id": "homemaker", "name": "Уютная норка", "desc": "Расставь дома {count} вещей", "metric": "decor_placed",
+      "tiers": [{ "at": 10, "reward": { "shells": 100 } }, { "at": 30, "reward": { "shells": 300 } }, { "at": 60, "reward": { "pearls": 15 } }]
+    },
+    {
+      "id": "generous", "name": "Щедрая клешня", "desc": "Отправь {count} подарков", "metric": "gifts_sent",
+      "tiers": [{ "at": 5, "reward": { "shells": 100 } }, { "at": 25, "reward": { "profile": ["title_generous"] } }, { "at": 100, "reward": { "pearls": 20 } }]
+    },
+    {
+      "id": "sociable", "name": "Общительный", "desc": "Набери {count} социальных очков", "metric": "social_points",
+      "tiers": [{ "at": 100, "reward": { "shells": 150 } }, { "at": 500, "reward": { "shells": 400 } }, { "at": 1500, "reward": { "pearls": 20 } }]
+    },
+    {
+      "id": "gull_nemesis", "name": "Гроза чаек", "desc": "Отбей у чаек {count} кладов", "metric": "event:gull_heist",
+      "tiers": [{ "at": 3, "reward": { "shells": 150 } }, { "at": 10, "reward": { "profile": ["title_gull_nemesis"] } }, { "at": 30, "reward": { "pearls": 15 } }]
+    },
+    {
+      "id": "old_salt", "name": "Морской волк", "desc": "Дорасти до {count} уровня", "metric": "level",
+      "tiers": [{ "at": 10, "reward": { "shells": 200 } }, { "at": 25, "reward": { "pearls": 15 } }, { "at": 50, "reward": { "pearls": 30, "profile": ["title_old_salt"] } }]
+    }
+  ]
+}

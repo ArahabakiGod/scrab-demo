@@ -1,0 +1,107 @@
+{
+  "version": 3,
+  "rules": {
+    "stats": "Характеристики краба. base — значение без прокачки; unit — как показывать прибавку игроку: count (+1), pct (доля: 0.05 → +5%), min (минуты). Значение стата = base + вклад треков + вклад перков (data/index.ts → statValue).",
+    "tracks": "Базовая прокачка за блёстки (экран «Развитие», вкладка «Улучшения»). Уровень трека повышается по одному за покупку, только дома. per_level — прибавка к стату за уровень (может быть отрицательной), levels — вместо per_level значения стата по уровням. cost_formula `shells = A * B^level`: цена следующего уровня, level — текущий уровень трека (0 у некупленного), округляется до 10 блёсток. requires_level — с какого уровня краба трек открыт.",
+    "perks": "Перки за очки уровня (вкладка «Перки»). Очки: points.per_level за каждый уровень краба после первого; потраченные считаются по рангам. Ранг перка повышается по одному; cost[i] — сколько очков стоит ранг i + 1. per_rank — прибавка к стату за ранг. requires_level — с какого уровня краба перк можно брать. reset — сброс всех перков с возвратом очков: первый бесплатно (first_free), дальше за pearls самоцветов."
+  },
+  "stats": {
+    "sortie_stamina":       { "name": "Энергия вылазки",               "base": 35, "unit": "count" },
+    "travel_max":           { "name": "Максимум Энергии путешествий",  "base": 5,  "unit": "count" },
+    "travel_regen_minutes": { "name": "Восстановление Энергии путешествий (мин)", "base": 30, "unit": "min" },
+    "travel_regen_pct":     { "name": "Модификатор восстановления",    "base": 0,  "unit": "pct" },
+    "strong_hit_chance":    { "name": "Шанс сильного удара",           "base": 0,  "unit": "pct" },
+    "dig_hints":            { "name": "Подсказки-глазики на вылазку",  "base": 0,  "unit": "count" },
+    "mailbox_capacity":     { "name": "Вместимость почтового ящика",   "base": 5,  "unit": "count" },
+    "rare_chance":          { "name": "Бонус к шансу редких",          "base": 0,  "unit": "pct" },
+    "sell_price_pct":       { "name": "Бонус к цене продажи",          "base": 0,  "unit": "pct" },
+    "xp_pct":               { "name": "Бонус к опыту за вылазку",      "base": 0,  "unit": "pct" },
+    "friendship_pct":       { "name": "Бонус к дружбе с торговцами",   "base": 0,  "unit": "pct" },
+    "start_shine":          { "name": "Находки, блестящие с начала вылазки", "base": 0, "unit": "count" },
+    "free_hit_chance":      { "name": "Шанс удара без траты Энергии вылазки", "base": 0, "unit": "pct" },
+    "free_trip_chance":     { "name": "Шанс выйти без траты Энергии путешествий", "base": 0, "unit": "pct" },
+    "buy_discount_pct":     { "name": "Скидка у торговцев", "base": 0, "unit": "pct" },
+    "craft_fee_pct":        { "name": "Скидка в мастерской", "base": 0, "unit": "pct" }
+  },
+  "tracks": [
+    {
+      "id": "strike", "name": "Сила удара", "stat": "strong_hit_chance", "per_level": 0.06, "max_level": 5,
+      "desc": "Иногда удар клешнёй выходит сильным и пробивает вдвое больше. Пригодится на твёрдых породах.",
+      "cost_formula": "shells = 120 * 1.9^level"
+    },
+    {
+      "id": "stamina", "name": "Выносливость", "stat": "sortie_stamina", "per_level": 2, "max_level": 10,
+      "desc": "Больше Энергии вылазки: больше ударов за один заход.",
+      "cost_formula": "shells = 60 * 1.55^level"
+    },
+    {
+      "id": "travel_max", "name": "Запас сил", "stat": "travel_max", "per_level": 1, "max_level": 5, "requires_level": 3,
+      "desc": "Больше Энергии путешествий помещается в запас.",
+      "cost_formula": "shells = 200 * 2^level"
+    },
+    {
+      "id": "travel_regen", "name": "Отдых", "stat": "travel_regen_minutes", "per_level": -2, "max_level": 5, "requires_level": 5,
+      "desc": "Энергия путешествий восстанавливается быстрее.",
+      "cost_formula": "shells = 150 * 1.9^level"
+    },
+    {
+      "id": "sharp_eyes", "name": "Зоркие глазки", "stat": "dig_hints", "per_level": 1, "max_level": 5,
+      "desc": "Подсказки-глазики на каждую вылазку: глазик показывает, где под породой спрятана находка.",
+      "cost_formula": "shells = 100 * 1.8^level"
+    }
+  ],
+  "perks": {
+    "points": { "per_level": 1 },
+    "reset": { "first_free": true, "pearls": 30 },
+    "list": [
+      {
+        "id": "haggler", "name": "Торговая жилка", "stat": "sell_price_pct", "per_rank": 0.05, "max_rank": 3, "cost": [1, 1, 2], "requires_level": 2,
+        "desc": "Торговцы платят больше за всё, что краб им продаёт."
+      },
+      {
+        "id": "curious", "name": "Любознательность", "stat": "xp_pct", "per_rank": 0.05, "max_rank": 3, "cost": [1, 1, 2], "requires_level": 2,
+        "desc": "Больше опыта за каждую вылазку."
+      },
+      {
+        "id": "merchant_friend", "name": "Душа компании", "stat": "friendship_pct", "per_rank": 0.25, "max_rank": 2, "cost": [1, 2], "requires_level": 4,
+        "desc": "Торговцы быстрее становятся друзьями: больше очков дружбы за каждую сделку."
+      },
+      {
+        "id": "keen_nose", "name": "Чуткий нюх", "stat": "start_shine", "per_rank": 1, "max_rank": 2, "cost": [2, 3], "requires_level": 6,
+        "desc": "С самого начала вылазки одна из находок под породой уже блестит."
+      },
+      {
+        "id": "light_claw", "name": "Лёгкая клешня", "stat": "free_hit_chance", "per_rank": 0.05, "max_rank": 3, "cost": [2, 2, 3], "requires_level": 10,
+        "desc": "Иногда удар совсем не тратит Энергию вылазки."
+      },
+      {
+        "id": "tailwind", "name": "Попутный ветер", "stat": "free_trip_chance", "per_rank": 0.1, "max_rank": 2, "cost": [3, 4], "requires_level": 15,
+        "desc": "Иногда выход на раскопки не тратит Энергию путешествий."
+      },
+      {
+        "id": "second_wind", "name": "Второе дыхание", "stat": "sortie_stamina", "per_rank": 10, "max_rank": 1, "cost": [5], "requires_level": 20,
+        "desc": "Заметно больше Энергии вылазки на каждый заход."
+      },
+      {
+        "id": "charm", "name": "Обаяние", "stat": "buy_discount_pct", "per_rank": 0.04, "max_rank": 3, "cost": [2, 2, 3], "requires_level": 25,
+        "desc": "Торговцы уступают в цене: всё, что краб у них покупает, дешевле. Складывается со скидкой дружбы."
+      },
+      {
+        "id": "regular_client", "name": "Постоянный клиент", "stat": "craft_fee_pct", "per_rank": 0.1, "max_rank": 2, "cost": [2, 3], "requires_level": 30,
+        "desc": "Варвара берёт меньше блёсток за работу в мастерской."
+      },
+      {
+        "id": "long_haul", "name": "Дальние походы", "stat": "travel_max", "per_rank": 1, "max_rank": 1, "cost": [4], "requires_level": 35,
+        "desc": "Ещё одна Энергия путешествий в запасе."
+      },
+      {
+        "id": "eagle_eye", "name": "Глаз-алмаз", "stat": "dig_hints", "per_rank": 1, "max_rank": 1, "cost": [5], "requires_level": 40,
+        "desc": "Ещё одна подсказка-глазик на каждую вылазку."
+      },
+      {
+        "id": "mighty_claw", "name": "Богатырская клешня", "stat": "strong_hit_chance", "per_rank": 0.05, "max_rank": 2, "cost": [3, 4], "requires_level": 45,
+        "desc": "Сильные удары случаются ещё чаще."
+      }
+    ]
+  }
+}

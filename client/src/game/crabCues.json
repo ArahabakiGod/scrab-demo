@@ -1,0 +1,299 @@
+{
+  "clips": {
+    "blink_both": [
+      {
+        "at": 0.04,
+        "sound": "blink"
+      }
+    ],
+    "blink_alt": [
+      {
+        "at": 0.03,
+        "sound": "blink",
+        "power": 0.8
+      },
+      {
+        "at": 0.15,
+        "sound": "blink",
+        "power": 0.8
+      }
+    ],
+    "blink_one": [
+      {
+        "at": 0.05,
+        "sound": "blink",
+        "power": 0.8
+      }
+    ],
+    "blink_one_alt": [
+      {
+        "at": 0.05,
+        "sound": "blink",
+        "power": 0.8
+      }
+    ],
+    "look_around": [
+      {
+        "at": 0.06,
+        "sound": "look_around",
+        "power": 0.7
+      },
+      {
+        "at": 0.66,
+        "sound": "look_around",
+        "power": 0.8
+      },
+      {
+        "at": 1.22,
+        "sound": "look_around",
+        "power": 0.5
+      },
+      {
+        "at": 2.06,
+        "sound": "look_around",
+        "power": 0.6
+      }
+    ],
+    "scratch": [
+      {
+        "at": 0.35,
+        "sound": "wave_swish",
+        "power": 0.35
+      },
+      {
+        "at": 1.12,
+        "sound": "scratch_stroke"
+      },
+      {
+        "at": 1.42,
+        "sound": "scratch_stroke",
+        "power": 0.9
+      },
+      {
+        "at": 1.72,
+        "sound": "scratch_stroke",
+        "power": 0.8
+      },
+      {
+        "at": 2.2,
+        "sound": "wave_swish",
+        "power": 0.3
+      }
+    ],
+    "wave": [
+      {
+        "at": 0.5,
+        "sound": "wave_swish",
+        "power": 0.5
+      },
+      {
+        "at": 1.58,
+        "sound": "wave_swish",
+        "power": 0.9
+      },
+      {
+        "at": 1.84,
+        "sound": "wave_swish",
+        "power": 0.8
+      },
+      {
+        "at": 2.1,
+        "sound": "wave_swish",
+        "power": 0.9
+      },
+      {
+        "at": 2.36,
+        "sound": "wave_swish",
+        "power": 0.8
+      },
+      {
+        "at": 2.62,
+        "sound": "wave_swish",
+        "power": 0.9
+      },
+      {
+        "at": 2.88,
+        "sound": "wave_swish",
+        "power": 0.7
+      },
+      {
+        "at": 3.4,
+        "sound": "wave_swish",
+        "power": 0.5
+      }
+    ],
+    "wave_alt": [
+      {
+        "at": 0.5,
+        "sound": "wave_swish",
+        "power": 0.5
+      },
+      {
+        "at": 1.58,
+        "sound": "wave_swish",
+        "power": 0.9
+      },
+      {
+        "at": 1.84,
+        "sound": "wave_swish",
+        "power": 0.8
+      },
+      {
+        "at": 2.1,
+        "sound": "wave_swish",
+        "power": 0.9
+      },
+      {
+        "at": 2.36,
+        "sound": "wave_swish",
+        "power": 0.8
+      },
+      {
+        "at": 2.62,
+        "sound": "wave_swish",
+        "power": 0.9
+      },
+      {
+        "at": 2.88,
+        "sound": "wave_swish",
+        "power": 0.7
+      },
+      {
+        "at": 3.4,
+        "sound": "wave_swish",
+        "power": 0.5
+      }
+    ],
+    "surprise": [
+      {
+        "at": 0.04,
+        "sound": "surprise"
+      },
+      {
+        "at": 0.22,
+        "fx": "surprise_burst"
+      },
+      {
+        "at": 0.5,
+        "sound": "land_thud",
+        "power": 0.25
+      },
+      {
+        "at": 0.52,
+        "fx": "puff_small"
+      }
+    ],
+    "gull_grab": [
+      {
+        "at": 0.08,
+        "sound": "gull_call"
+      },
+      {
+        "at": 0.86,
+        "sound": "claw_grab"
+      },
+      {
+        "at": 0.88,
+        "fx": "feathers"
+      }
+    ],
+    "gull_fall": [
+      {
+        "at": 0.0,
+        "sound": "fall_whistle"
+      },
+      {
+        "at": 0.02,
+        "fx": "wind_lines"
+      }
+    ],
+    "land": [
+      {
+        "at": 0.0,
+        "sound": "land_thud"
+      },
+      {
+        "at": 0.0,
+        "fx": "land_dust"
+      }
+    ],
+    "plant_flag": [
+      {
+        "at": 0.3,
+        "sound": "rummage"
+      },
+      {
+        "at": 0.3,
+        "fx": "dust_cloud"
+      },
+      {
+        "at": 1.25,
+        "sound": "flag_pull"
+      },
+      {
+        "at": 1.25,
+        "fx": "flag_pop"
+      },
+      {
+        "at": 1.9,
+        "sound": "flag_swing"
+      },
+      {
+        "at": 2.17,
+        "sound": "flag_stab"
+      },
+      {
+        "at": 2.17,
+        "fx": "plant_contact"
+      }
+    ]
+  },
+  "gestures": {
+    "plant": [
+      {
+        "atFrac": 0.5,
+        "sound": "gesture_plant"
+      }
+    ],
+    "reach": [
+      {
+        "atFrac": 0.3,
+        "sound": "gesture_reach"
+      }
+    ],
+    "dance": [
+      {
+        "atFrac": 0.1,
+        "sound": "gesture_dance"
+      }
+    ],
+    "clap": [
+      {
+        "atFrac": 0.3,
+        "sound": "gesture_clap"
+      }
+    ],
+    "shake": [
+      {
+        "atFrac": 0.2,
+        "sound": "gesture_shake"
+      }
+    ],
+    "sink": [
+      {
+        "atFrac": 0.15,
+        "sound": "gesture_sink"
+      }
+    ],
+    "hop": [
+      {
+        "atFrac": 0.15,
+        "sound": "gesture_hop"
+      }
+    ]
+  },
+  "events": {
+    "step": "step",
+    "tap": "tap_reaction"
+  }
+}

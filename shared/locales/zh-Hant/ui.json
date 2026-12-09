@@ -1,0 +1,85 @@
+{
+  "app": {
+    "load_error": "無法載入存檔：{error}"
+  },
+  "format": {
+    "list_separator": "、"
+  },
+  "nav": {
+    "home": "家",
+    "storage": "倉庫",
+    "go_home": "回家",
+    "island": "島嶼"
+  },
+  "hud": {
+    "level": "{level} 級",
+    "settings": "設定",
+    "travel": "旅行"
+  },
+  "phase": {
+    "dawn": "黎明",
+    "day": "白天",
+    "dusk": "黃昏",
+    "night": "夜晚"
+  },
+  "beach": {
+    "time_left": "還剩 {h} 小時 {m} 分鐘",
+    "time_left_min": "還剩 {m} 分鐘",
+    "zone_locked": "{level} 級開放",
+    "zone_quiet": "暫時很安靜",
+    "site": "{event} · {size}",
+    "cost": "旅行 {travel} · 體力 {stamina}",
+    "zone_locked_toast": "此區域 {level} 級開放",
+    "zone_idle": "這裡暫時什麼也沒發生",
+    "no_energy": "旅行能量不足"
+  },
+  "dig": {
+    "stamina": "體力：{value} / {max}",
+    "found": "已發現：{count}",
+    "hint": "提示：有一個埋著東西的格子會閃閃發光",
+    "hint_nothing": "小眼睛再也看不到別的了",
+    "finish_item_first": "先把發現物完整挖出來",
+    "no_stamina": "這次出行的體力用完了"
+  },
+  "sortie": {
+    "empty": "空著蟹鉗回來了",
+    "carried": "帶回 {count} 件：{names}"
+  },
+  "controls": {
+    "choose_title": "要怎麼操控螃蟹？",
+    "tap_title": "點擊",
+    "tap_text": "點一下地面，螃蟹就會自己走過去。單手就能玩。",
+    "joystick_title": "搖桿",
+    "joystick_text": "手指按在哪裡，搖桿就出現在哪裡。適合喜歡自己掌控方向的玩家。",
+    "done": "完成",
+    "change_later": "隨時可以在設定中更改。"
+  },
+  "settings": {
+    "title": "設定",
+    "controls": "螃蟹操控",
+    "language": "語言",
+    "language_auto": "跟隨系統（{language}）",
+    "timezone": "時區",
+    "timezone_text": "{zone}。白天、夜晚和商人來訪都依照這個時區計算。每 {count} 天可更改一次（即將推出）。",
+    "reset": "重置進度",
+    "reset_confirm": "要清除全部進度嗎？此操作無法復原。",
+    "close": "關閉"
+  },
+  "storage": {
+    "title": "倉庫",
+    "empty": "還是空的。去沙灘看看吧！"
+  },
+  "onboarding": {
+    "storm_title": "風暴平息了",
+    "storm_text": "一隻小螃蟹被沖上了岸，躲到了棕櫚樹下。牠叫什麼名字？",
+    "name_placeholder": "螃蟹的名字",
+    "start": "開始",
+    "name_rules": "{min} 到 {max} 個字元。第一次改名免費。"
+  },
+  "map": {
+    "to_island": "返回地圖",
+    "region_go": "前往",
+    "region_merchant": "商人：{name}",
+    "region_soon": "將在日後的更新中開放"
+  }
+}

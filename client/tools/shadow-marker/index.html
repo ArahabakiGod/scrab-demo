@@ -1,0 +1,220 @@
+<title>Тени раскопа</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Раскладка: список картинок | холст с песком и тенью | панель свойств; на телефоне холст сверху, панель под ним. */
+:root {
+  --bg: #efe4cc;        /* сухой песок */
+  --card: #f8f0de;      /* светлый лист панели */
+  --ink: #2a2138;       /* цвет тени в игре (SHADOW_RGB) */
+  --muted: #6e6378;
+  --line: #d8c7a3;
+  --accent: #14707a;    /* морская вода */
+  --accent-ink: #f4fbfb;
+  --warn: #b4441b;
+  --chip-game: #e5d6b3;
+  --chip-auto: #ead2c4;
+  --font-ui: "Nunito", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+  --r: 10px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #181423; --card: #221c30; --ink: #ece3d2; --muted: #a59bb2; --line: #3a3150;
+    --accent: #4fb2b5; --accent-ink: #0d1d1f; --warn: #f08a5d; --chip-game: #3b3350; --chip-auto: #4a2f38; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #181423; --card: #221c30; --ink: #ece3d2; --muted: #a59bb2; --line: #3a3150;
+  --accent: #4fb2b5; --accent-ink: #0d1d1f; --warn: #f08a5d; --chip-game: #3b3350; --chip-auto: #4a2f38; color-scheme: dark;
+}
+html, body { height: 100%; }
+body { background: var(--bg); color: var(--ink); font: 500 14px/1.45 var(--font-ui); }
+* { box-sizing: border-box; }
+button, select, input, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.app { display: grid; grid-template-columns: 236px minmax(0, 1fr) 336px; height: 100%; }
+
+/* список */
+.list { border-right: 1px solid var(--line); overflow-y: auto; padding-block: 16px 24px; padding-inline: 12px; display: flex; flex-direction: column; gap: 14px; }
+.brand h1 { margin: 0; font-size: 20px; font-weight: 800; letter-spacing: -0.01em; text-wrap: balance; }
+.brand p { margin: 2px 0 0; color: var(--muted); font-size: 12.5px; }
+.group h2 { margin: 0 0 4px; font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+.group ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 1px; }
+.item { display: grid; grid-template-columns: 34px minmax(0, 1fr) 8px; align-items: center; gap: 8px; width: 100%; padding: 4px 6px; border: 0; border-radius: 8px; background: none; text-align: left; }
+.item:hover { background: color-mix(in srgb, var(--card) 70%, transparent); }
+.item[aria-current="true"] { background: var(--card); box-shadow: inset 0 0 0 1px var(--line); }
+.item img { width: 34px; height: 28px; object-fit: contain; }
+.item span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dot { width: 8px; height: 8px; border-radius: 50%; background: transparent; }
+.dot.marked { background: var(--accent); }
+.dot.auto { box-shadow: inset 0 0 0 1.5px var(--warn); }
+
+/* холст */
+.stage { display: flex; flex-direction: column; min-width: 0; min-height: 0; }
+.stage-bar { display: flex; align-items: center; gap: 8px; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+.stage-bar select { flex: 1; min-width: 0; padding: 6px 8px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); }
+.stage-bar .name { flex: 1; min-width: 0; font-weight: 800; font-size: 16px; }
+.stage-bar .name code { font: 400 12px var(--font-mono); color: var(--muted); margin-left: 8px; }
+.icon-btn { width: 34px; height: 34px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); font-weight: 800; }
+.canvas-wrap { position: relative; flex: 1; min-height: 0; touch-action: none; overflow: hidden; background: #e8cf9a; }
+.canvas-wrap canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.zoom { position: absolute; right: 10px; top: 10px; display: flex; gap: 4px; }
+.zoom button { min-width: 34px; height: 30px; padding: 0 8px; border: 0; border-radius: 7px; background: rgba(42, 33, 56, 0.78); color: #f6efe0; font-weight: 700; }
+.sun-tag { position: absolute; left: 10px; top: 10px; padding: 4px 9px; border-radius: 7px; background: rgba(42, 33, 56, 0.78); color: #f6efe0; font: 600 12px var(--font-mono); }
+.hint { position: absolute; left: 10px; right: 10px; bottom: 10px; padding: 7px 10px; border-radius: 8px; background: rgba(248, 240, 222, 0.92); color: #2a2138; font-size: 12.5px; max-width: 520px; }
+.tools { display: flex; flex-wrap: wrap; gap: 6px; padding: 10px 12px; border-top: 1px solid var(--line); }
+.tools .sep { flex: 0 0 1px; background: var(--line); margin-inline: 4px; }
+
+/* сегменты и кнопки */
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button, .tools button, .btn { padding: 6px 11px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); font-weight: 700; font-size: 13px; }
+.seg button[aria-pressed="true"], .tools button[aria-pressed="true"], .parts button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.btn.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+button:disabled { opacity: 0.4; cursor: default; }
+
+/* панель */
+.panel { border-left: 1px solid var(--line); overflow-y: auto; padding-block: 14px 28px; padding-inline: 16px; display: flex; flex-direction: column; gap: 18px; }
+.sec { display: flex; flex-direction: column; gap: 9px; }
+.sec h3 { margin: 0; font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+.title-row { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.title-row h2 { margin: 0; font-size: 22px; font-weight: 800; text-wrap: balance; }
+.mono { font: 400 12px var(--font-mono); color: var(--muted); }
+.chip { flex: none; padding: 2px 8px; border-radius: 99px; font-size: 11.5px; font-weight: 800; background: var(--chip-game); }
+.chip.marked { background: var(--accent); color: var(--accent-ink); }
+.chip.auto { background: var(--chip-auto); }
+.note { margin: 0; color: var(--muted); font-size: 12.5px; }
+.field { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 2px 8px; font-size: 13px; }
+.field input[type="range"] { grid-column: 1 / -1; width: 100%; accent-color: var(--accent); }
+.field input[type="color"] { width: 44px; height: 28px; padding: 0; border: 1px solid var(--line); border-radius: 6px; background: none; }
+.check input { accent-color: var(--accent); }
+.field output { font: 600 12px var(--font-mono); font-variant-numeric: tabular-nums; }
+.row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.row label { display: flex; flex-direction: column; gap: 3px; font-size: 12.5px; color: var(--muted); flex: 1; min-width: 120px; }
+.row select { padding: 6px 8px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--ink); }
+.check { display: flex; gap: 8px; align-items: center; font-size: 13px; }
+.parts { display: flex; flex-wrap: wrap; gap: 4px; }
+textarea { width: 100%; min-height: 120px; resize: vertical; padding: 8px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); font: 400 11.5px/1.5 var(--font-mono); white-space: pre; }
+.save { font-size: 12.5px; font-weight: 700; }
+.save.err { color: var(--warn); }
+
+@media (max-width: 899px) {
+  .app { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto; height: auto; }
+  .list { display: none; }
+  .stage { height: 64vh; min-height: 360px; position: sticky; top: env(safe-area-inset-top, 0px); z-index: 2; background: var(--bg); }
+  .stage-bar .name { display: none; }
+  .panel { border-left: 0; padding-inline: 16px; }
+  .tools { padding-inline: 8px; }
+}
+@media (min-width: 900px) { .stage-bar select { display: none; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+<div class="app">
+  <aside class="list">
+    <header class="brand">
+      <h1>Тени раскопа</h1>
+      <p>Опоры, пятна касания и тела для теней от солнца и фонарей</p>
+    </header>
+    <div id="groups"></div>
+  </aside>
+
+  <main class="stage">
+    <div class="stage-bar">
+      <button class="icon-btn" id="prev" aria-label="Предыдущая картинка">&lsaquo;</button>
+      <select id="pick" aria-label="Картинка"></select>
+      <div class="name" id="stageName"></div>
+      <button class="icon-btn" id="next" aria-label="Следующая картинка">&rsaquo;</button>
+    </div>
+    <div class="canvas-wrap" id="wrap">
+      <canvas id="cv"></canvas>
+      <div class="sun-tag" id="sunTag"></div>
+      <div class="zoom">
+        <button id="zoomOut" aria-label="Отдалить">&minus;</button>
+        <button id="fit">Вписать</button>
+        <button id="zoomIn" aria-label="Приблизить">+</button>
+      </div>
+      <div class="hint" id="hint"></div>
+    </div>
+    <div class="tools" id="tools">
+      <button data-mode="move">Двигать</button>
+      <button data-mode="pivot">Опора</button>
+      <button data-mode="foot">Пятно</button>
+      <button data-mode="part">Тело</button>
+      <span class="sep"></span>
+      <button data-act="newPart">Новое тело</button>
+      <button data-act="box">Коробка по картинке</button>
+      <button data-act="del">Удалить выбранное</button>
+    </div>
+  </main>
+
+  <section class="panel">
+    <div class="sec">
+      <div class="title-row"><h2 id="sName"></h2><span class="chip" id="sStatus"></span></div>
+      <div class="mono" id="sId"></div>
+      <div class="row"><button class="btn" id="reset">Вернуть как в игре</button></div>
+    </div>
+
+    <div class="sec">
+      <h3>Как отбрасывает тень</h3>
+      <div class="seg" id="views">
+        <button data-view="stand">Стоит</button>
+        <button data-view="body">Тело</button>
+        <button data-view="lie">Лежит</button>
+        <button data-view="lamp">Фонарь</button>
+        <button data-view="light">Светится</button>
+        <button data-view="air">Летит</button>
+        <button data-view="none">Без тени</button>
+      </div>
+      <p class="note" id="viewNote"></p>
+      <div class="sec" id="params"></div>
+    </div>
+
+    <div class="sec">
+      <h3>Свет</h3>
+      <div class="seg" id="lightKind">
+        <button data-k="sun">Солнце</button>
+        <button data-k="lamp">Фонарь рядом</button>
+      </div>
+      <div class="sec" id="sunBox">
+        <label class="field">Время <output id="hourOut"></output><input type="range" id="hour" min="5" max="22" step="0.25"></label>
+        <div class="seg" id="presets">
+          <button data-h="8">Утро</button><button data-h="13">Полдень</button><button data-h="19">Вечер</button>
+        </div>
+        <div class="row">
+          <label>Сезон <select id="season"></select></label>
+          <label>Погода <select id="weather"></select></label>
+        </div>
+      </div>
+      <div class="sec" id="lampBox">
+        <label class="field">Высота фонаря, в высотах вещи <output id="lampHOut"></output><input type="range" id="lampH" min="0.3" max="4" step="0.05"></label>
+        <p class="note">Жёлтый фонарь на холсте перетаскивается по земле. В игре тени от фонарей пока нет: это предпросмотр по той же разметке.</p>
+      </div>
+      <label class="field">Наклон земли (на раскопках 0.87) <output id="tiltOut"></output><input type="range" id="tilt" min="0.4" max="1" step="0.01"></label>
+    </div>
+
+    <div class="sec">
+      <h3>Вид</h3>
+      <div class="seg" id="compare">
+        <button data-c="draft">Моя разметка</button>
+        <button data-c="game">Как в игре сейчас</button>
+      </div>
+      <label class="field">Картинка <output id="alphaOut"></output><input type="range" id="spriteAlpha" min="0" max="1" step="0.05"></label>
+      <label class="check"><input type="checkbox" id="marks"> Показывать разметку</label>
+      <label class="check"><input type="checkbox" id="nightOn"> Ночь: темнота и свет вещи, как в игре</label>
+    </div>
+
+    <div class="sec">
+      <h3>Готово</h3>
+      <div class="save" id="saveState"></div>
+      <p class="note">Разметка сохраняется сама. Скажи Claude «забери разметку теней», или скопируй строки ниже в SHADOW_SPECS.</p>
+      <textarea id="out" readonly aria-label="Строки для SHADOW_SPECS"></textarea>
+      <div class="row"><button class="btn primary" id="copy">Скопировать</button></div>
+    </div>
+  </section>
+</div>
+
+<script type="module" src="./main.ts"></script>

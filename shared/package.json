@@ -1,0 +1,29 @@
+{
+  "name": "@scrab/shared",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Shared game rules, data, translations and tools for Scrab (used by the client and the API)",
+  "exports": {
+    "./data": "./src/data/index.ts",
+    "./i18n/*": "./src/i18n/*.ts",
+    "./*": "./src/*.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit -p .",
+    "test": "vitest run",
+    "validate:data": "node tools/validate-data.mjs",
+    "i18n": "node tools/i18n.mjs",
+    "prompts": "node tools/item-prompts.mjs > ../docs/ITEM_PROMPTS.md",
+    "check": "npm run validate:data && npm run typecheck && npm test"
+  },
+  "dependencies": {
+    "luxon": "^3.7.2"
+  },
+  "devDependencies": {
+    "@types/luxon": "^3.7.5",
+    "@types/node": "^26.6.3",
+    "typescript": "^7.0.2",
+    "vitest": "^5.0.2"
+  }
+}

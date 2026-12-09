@@ -1,0 +1,88 @@
+{
+  "app": {
+    "load_error": "Impossibile caricare il salvataggio: {error}"
+  },
+  "format": {
+    "list_separator": ", "
+  },
+  "nav": {
+    "home": "Casa",
+    "storage": "Magazzino",
+    "go_home": "Torna a casa",
+    "island": "Isola"
+  },
+  "hud": {
+    "level": "Liv. {level}",
+    "settings": "Impostazioni",
+    "travel": "Viaggio"
+  },
+  "phase": {
+    "dawn": "Alba",
+    "day": "Giorno",
+    "dusk": "Tramonto",
+    "night": "Notte"
+  },
+  "beach": {
+    "time_left": "ancora {h} h {m} min",
+    "time_left_min": "ancora {m} min",
+    "zone_locked": "Si apre al livello {level}",
+    "zone_quiet": "Per ora è tutto tranquillo",
+    "site": "{event} · {size}",
+    "cost": "Viaggio {travel} · resistenza {stamina}",
+    "zone_locked_toast": "Questa zona si apre al livello {level}",
+    "zone_idle": "Qui per ora non succede niente",
+    "no_energy": "Energia di viaggio insufficiente"
+  },
+  "dig": {
+    "stamina": "Resistenza: {value} / {max}",
+    "found": "Trovato: {count}",
+    "hint": "Suggerimento: una casella con un ritrovamento inizierà a brillare",
+    "hint_nothing": "Gli occhietti non vedono nient'altro",
+    "finish_item_first": "Prima dissotterra tutto il ritrovamento",
+    "no_stamina": "Resistenza finita per questa uscita"
+  },
+  "sortie": {
+    "empty": "Di ritorno a chele vuote",
+    "carried": "Portato a casa {count}: {names}"
+  },
+  "controls": {
+    "choose_title": "Come vuoi guidare il granchio?",
+    "tap_title": "Tocco",
+    "tap_text": "Tocca un punto e il granchio ci andrà da solo. Comodo con una mano.",
+    "joystick_title": "Joystick",
+    "joystick_text": "Il joystick appare dove tocchi lo schermo. Per chi ama guidare.",
+    "done": "Fatto",
+    "change_later": "Puoi cambiarlo quando vuoi nelle impostazioni."
+  },
+  "settings": {
+    "title": "Impostazioni",
+    "controls": "Controllo del granchio",
+    "language": "Lingua",
+    "language_auto": "Lingua di sistema ({language})",
+    "timezone": "Fuso orario",
+    "timezone_text": {
+      "one": "{zone}. Giorno, notte e visite dei mercanti seguono questo fuso. Si può cambiare una volta al giorno (presto).",
+      "other": "{zone}. Giorno, notte e visite dei mercanti seguono questo fuso. Si può cambiare una volta ogni {count} giorni (presto)."
+    },
+    "reset": "Azzera i progressi",
+    "reset_confirm": "Cancellare tutti i progressi? Non si può annullare.",
+    "close": "Chiudi"
+  },
+  "storage": {
+    "title": "Magazzino",
+    "empty": "Ancora vuoto. Fai un salto in spiaggia!"
+  },
+  "onboarding": {
+    "storm_title": "La tempesta si è calmata",
+    "storm_text": "Un granchietto è stato portato a riva dalle onde e si è nascosto sotto una palma. Come si chiama?",
+    "name_placeholder": "Nome del granchio",
+    "start": "Inizia",
+    "name_rules": "Da {min} a {max} caratteri. Il primo cambio di nome è gratuito."
+  },
+  "map": {
+    "to_island": "Torna alla mappa",
+    "region_go": "Vai lì",
+    "region_merchant": "Mercante: {name}",
+    "region_soon": "In arrivo con un futuro aggiornamento"
+  }
+}
