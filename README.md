@@ -1,5 +1,7 @@
 # Scrab (browser demo source)
 
+I developed **Scrab** and used an AI assistant to prepare this browser demo of the game.
+
 Scrab is a cozy mobile collecting game about a hermit crab that digs up beach treasures, cleans the finds, trades with visitors and decorates a home. It is written in TypeScript end to end.
 
 **Live demo:** https://arahabakigod.github.io/demos/scrab/index.html
